@@ -1,12 +1,12 @@
 {
-  "asset_count": 105,
+  "asset_count": 139,
   "counts": {
-    "images": 79,
+    "images": 113,
     "videos": 20,
     "other": 1,
     "pdfs": 5
   },
-  "total_bytes": 259000831,
+  "total_bytes": 259937853,
   "assets": [
     {
       "source": "frames/01_lodha/felicitation by vice chancellor, Somak Raychaudhury.jpg",
@@ -705,6 +705,210 @@
       "sha256": "088709608e5f4976a8173bef565deda3dda175bdb7fe6cc8cb3152186a00553d",
       "source_bytes": 17729984,
       "source_sha256": "0e14e02a3554588c8de764685675a9585f4e68a6c2fdb832a984e7896e71bc2b"
+    },
+    {
+      "source": "logos/ashoka.png",
+      "file": "final_frames/logo_ashoka.png",
+      "bytes": 49048,
+      "sha256": "983a28aac2846dcdef88f2fbc3b4fe65ae608fadc7d4588648ea9436a025531c"
+    },
+    {
+      "source": "logos/bblc.png",
+      "file": "final_frames/logo_bblc.png",
+      "bytes": 15728,
+      "sha256": "db8532e1f31098285c603a62571890d8a01f53a67cbe708e804913c8b096ba69"
+    },
+    {
+      "source": "logos/cbse.svg",
+      "file": "final_frames/logo_cbse.svg",
+      "bytes": 38430,
+      "sha256": "bf6be9a7d1c05d7a7acf4f2dd1aa58d77ad1e35bf988daac0154952250e56bb4"
+    },
+    {
+      "source": "logos/chitkara.png",
+      "file": "final_frames/logo_chitkara.png",
+      "bytes": 6268,
+      "sha256": "7a2ebda510f128a6232e0dc8d9a2766ce8a9e295b7f7e168a6c1f2b446659d7c"
+    },
+    {
+      "source": "logos/designchampionship.png",
+      "file": "final_frames/logo_designchampionship.png",
+      "bytes": 21163,
+      "sha256": "b7f204e7fb3c28f6e62e56540f2e2510d03f8346c2d03323a3d5ff2926360086"
+    },
+    {
+      "source": "logos/fitt.png",
+      "file": "final_frames/logo_fitt.png",
+      "bytes": 24354,
+      "sha256": "00e559acea3bc739f04e6bd3564d96ba66bb3bfcf1baeadf3d0d6da2cc6a3361"
+    },
+    {
+      "source": "logos/generation-global.svg",
+      "file": "final_frames/logo_generation_global.svg",
+      "bytes": 5096,
+      "sha256": "0fd350612f37d8ea3fc11e591ac305300046eeacb6bcfa8cfa63223453f1ce2e"
+    },
+    {
+      "source": "logos/ggv.svg",
+      "file": "final_frames/logo_ggv.svg",
+      "bytes": 212143,
+      "sha256": "31dc11ee8876507aecd879f5c0722ac34d6024782d2bec77eed9a24236dabd89"
+    },
+    {
+      "source": "logos/gosharpener.png",
+      "file": "final_frames/logo_gosharpener.png",
+      "bytes": 2131,
+      "sha256": "ddfd98ed52904b0891ad2bac99ff52f35d3b09da15efa627c5b8fe5d81abc6dc"
+    },
+    {
+      "source": "logos/gurukul.png",
+      "file": "final_frames/logo_gurukul.png",
+      "bytes": 37159,
+      "sha256": "3d8e27edc45d9ecedb60332c5d7ecede575d8f75f0df0971fcdca66de06e98c7"
+    },
+    {
+      "source": "logos/iai2o.svg",
+      "file": "final_frames/logo_iai2o.svg",
+      "bytes": 27822,
+      "sha256": "c871a89574f3e3199093ff26909b2d3f29e1a326b06c176971fd48556b4e826f"
+    },
+    {
+      "source": "logos/ieee.svg",
+      "file": "final_frames/logo_ieee.svg",
+      "bytes": 2318,
+      "sha256": "5cda279c50202625385870ea97b542c6475da52622b50b9ef7ecfa679b45b09e"
+    },
+    {
+      "source": "logos/iitd.svg",
+      "file": "final_frames/logo_iitd.svg",
+      "bytes": 53377,
+      "sha256": "93b6dd4e50148d4c7d267522d79be887a05f63af19b17b5aa185e2c3ea1b7251"
+    },
+    {
+      "source": "logos/jharkhand-forest.png",
+      "file": "final_frames/logo_jharkhand_forest.png",
+      "bytes": 11746,
+      "sha256": "d55b9df39471d100ab213c5801f1f8c86dcfac3100a711ba152b73c73efd3da5"
+    },
+    {
+      "source": "logos/jhu-ghlc.png",
+      "file": "final_frames/logo_jhu_ghlc.png",
+      "bytes": 11276,
+      "sha256": "21147082537ee05349a767613b0af8deff0aeaedbb5fcfa92eaf3153ff5dbbcf"
+    },
+    {
+      "source": "logos/kku.png",
+      "file": "final_frames/logo_kku.png",
+      "bytes": 27351,
+      "sha256": "6306598c5186d2db836b157f2f75808ac83202f04b4244292a632d8685907e5f"
+    },
+    {
+      "source": "logos/lodha.svg",
+      "file": "final_frames/logo_lodha.svg",
+      "bytes": 1947,
+      "sha256": "04cc1dc6f0bb76a88f74bfbd0c4c7569a21774091a63f5f9c0be4fdd81270fc9"
+    },
+    {
+      "source": "logos/mdpi.svg",
+      "file": "final_frames/logo_mdpi.svg",
+      "bytes": 1440,
+      "sha256": "7ec3246e7565dc4480d3ace478b91847169737a02de01a4be0a21ed6cfb123a0"
+    },
+    {
+      "source": "logos/mercatus.svg",
+      "file": "final_frames/logo_mercatus.svg",
+      "bytes": 657,
+      "sha256": "19ef5c04737a3bd0c1cd03ce96ad85c0a02d073d36478e9257bcbfcacf47481c"
+    },
+    {
+      "source": "logos/mit.svg",
+      "file": "final_frames/logo_mit.svg",
+      "bytes": 753,
+      "sha256": "913f53a1895f577e310b4252f67826fe29a1098f0a75b551d7c0d9ad4779593f"
+    },
+    {
+      "source": "logos/niet.png",
+      "file": "final_frames/logo_niet.png",
+      "bytes": 23805,
+      "sha256": "e31a16f0ff4bfbf7b99e604d7f7bbb432ee710de90aed575810c97f459877503"
+    },
+    {
+      "source": "logos/nus.svg",
+      "file": "final_frames/logo_nus.svg",
+      "bytes": 131376,
+      "sha256": "ea06b394f3c3a763c7f8013956d84fd52541bc652c08badedd3fdbedb5022754"
+    },
+    {
+      "source": "logos/nyas.png",
+      "file": "final_frames/logo_nyas.png",
+      "bytes": 14766,
+      "sha256": "e24a6e3a76f7d6949c58e3e899852219534861ea9562ba0d372bf8431c093cbf"
+    },
+    {
+      "source": "logos/projectgrid.png",
+      "file": "final_frames/logo_projectgrid.png",
+      "bytes": 5906,
+      "sha256": "a8d5fb29150eb32fbf4646dea38971665fe6b8968f641be96549bca921762954"
+    },
+    {
+      "source": "logos/ryn.png",
+      "file": "final_frames/logo_ryn.png",
+      "bytes": 24346,
+      "sha256": "ed18aeb4295d9b1df6841b79fc666b7463b9f97409b70a8903a33d3c7acbe7a2"
+    },
+    {
+      "source": "logos/samsung.svg",
+      "file": "final_frames/logo_samsung.svg",
+      "bytes": 4511,
+      "sha256": "857991fcd30dc7e564476eadda4bf3dd31a03b49b710d468684587da6fd1fe9d"
+    },
+    {
+      "source": "logos/sjwp.png",
+      "file": "final_frames/logo_sjwp.png",
+      "bytes": 23509,
+      "sha256": "c4c68474c63e0597936c4ff3abbed44bd32f9a4b27d1144f6404b54d122f2555"
+    },
+    {
+      "source": "logos/springer.svg",
+      "file": "final_frames/logo_springer.svg",
+      "bytes": 4906,
+      "sha256": "a1683ca5792bcc0acd5bbe2eb9908eb82835f0bd9120a90609f6f2a5e684f9e3"
+    },
+    {
+      "source": "logos/sssutms.png",
+      "file": "final_frames/logo_sssutms.png",
+      "bytes": 21946,
+      "sha256": "dcabe8f8701a71ce344a85638ab66d678733b5634ad11e4ff05405b02f49be0d"
+    },
+    {
+      "source": "logos/tatapower.svg",
+      "file": "final_frames/logo_tatapower.svg",
+      "bytes": 6469,
+      "sha256": "0503678223b066124ac89dd2db594b15e5287076f4e5cdb24dda66920b729255"
+    },
+    {
+      "source": "logos/varshney-samaj.png",
+      "file": "final_frames/logo_varshney_samaj.png",
+      "bytes": 29294,
+      "sha256": "8aff8487021bc1ea350cce6b5882bbee8a648e5b6b7b435a5116ad87a21f5684"
+    },
+    {
+      "source": "logos/wiley.svg",
+      "file": "final_frames/logo_wiley.svg",
+      "bytes": 3523,
+      "sha256": "3e991c4cc890229eebcadd3dfaf870c3fed187553619e68772a00ba7e65c9682"
+    },
+    {
+      "source": "logos/yau.png",
+      "file": "final_frames/logo_yau.png",
+      "bytes": 87948,
+      "sha256": "6644b18091c86d72a6bdfd82d3f13b89a272128cbbfd5b35fc56ddbf03b5235b"
+    },
+    {
+      "source": "rec/chetna.webp",
+      "file": "final_frames/portrait_chetna.webp",
+      "bytes": 4510,
+      "sha256": "43f9327656bb6f099a61738e73a6791be5d8c4f0b48eec6d4884b5201729d73e"
     }
   ]
 }

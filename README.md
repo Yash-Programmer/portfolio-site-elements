@@ -6,7 +6,7 @@ Keep `index.html` beside `final_frames/` when publishing. The page loads its gal
 
 `frames/` is for development source media only and is not required to run or publish the site. The live page loads its local assets exclusively from `final_frames/`. `source_frames_map.md` describes the development archive; the source paths below record each asset's original location.
 
-105 published asset files: 79 images, 20 videos, 5 PDFs, and 1 directory map.
+139 published asset files: 113 images, 20 videos, 5 PDFs, and 1 directory map.
 
 Oversized media was optimized after copying. Every published file is below 19,000,000 bytes; videos processed in this optimization are below 18,000,000 bytes. MP4 and MOV outputs use H.264, AAC, and faststart; the MKV retains its container with its index at the front.
 
@@ -119,3 +119,37 @@ Oversized media was optimized after copying. Every published file is below 19,00
 | [bts_10_top40_water_damage.mp4](bts_10_top40_water_damage.mp4) | `bts/samsung top40/phone got water damage after pool party.mp4` |
 | [bts_10_top40_apple_store.jpg](bts_10_top40_apple_store.jpg) | `bts/samsung top40/in apple store with samsung tshirt fuuhh.png` |
 | [bts_10_top40_toy_train.jpg](bts_10_top40_toy_train.jpg) | `bts/samsung top40/hahaha, in toy train like kids.png` |
+| [logo_ashoka.png](logo_ashoka.png) | logos/ashoka.png |
+| [logo_bblc.png](logo_bblc.png) | logos/bblc.png |
+| [logo_cbse.svg](logo_cbse.svg) | logos/cbse.svg |
+| [logo_chitkara.png](logo_chitkara.png) | logos/chitkara.png |
+| [logo_designchampionship.png](logo_designchampionship.png) | logos/designchampionship.png |
+| [logo_fitt.png](logo_fitt.png) | logos/fitt.png |
+| [logo_generation_global.svg](logo_generation_global.svg) | logos/generation-global.svg |
+| [logo_ggv.svg](logo_ggv.svg) | logos/ggv.svg |
+| [logo_gosharpener.png](logo_gosharpener.png) | logos/gosharpener.png |
+| [logo_gurukul.png](logo_gurukul.png) | logos/gurukul.png |
+| [logo_iai2o.svg](logo_iai2o.svg) | logos/iai2o.svg |
+| [logo_ieee.svg](logo_ieee.svg) | logos/ieee.svg |
+| [logo_iitd.svg](logo_iitd.svg) | logos/iitd.svg |
+| [logo_jharkhand_forest.png](logo_jharkhand_forest.png) | logos/jharkhand-forest.png |
+| [logo_jhu_ghlc.png](logo_jhu_ghlc.png) | logos/jhu-ghlc.png |
+| [logo_kku.png](logo_kku.png) | logos/kku.png |
+| [logo_lodha.svg](logo_lodha.svg) | logos/lodha.svg |
+| [logo_mdpi.svg](logo_mdpi.svg) | logos/mdpi.svg |
+| [logo_mercatus.svg](logo_mercatus.svg) | logos/mercatus.svg |
+| [logo_mit.svg](logo_mit.svg) | logos/mit.svg |
+| [logo_niet.png](logo_niet.png) | logos/niet.png |
+| [logo_nus.svg](logo_nus.svg) | logos/nus.svg |
+| [logo_nyas.png](logo_nyas.png) | logos/nyas.png |
+| [logo_projectgrid.png](logo_projectgrid.png) | logos/projectgrid.png |
+| [logo_ryn.png](logo_ryn.png) | logos/ryn.png |
+| [logo_samsung.svg](logo_samsung.svg) | logos/samsung.svg |
+| [logo_sjwp.png](logo_sjwp.png) | logos/sjwp.png |
+| [logo_springer.svg](logo_springer.svg) | logos/springer.svg |
+| [logo_sssutms.png](logo_sssutms.png) | logos/sssutms.png |
+| [logo_tatapower.svg](logo_tatapower.svg) | logos/tatapower.svg |
+| [logo_varshney_samaj.png](logo_varshney_samaj.png) | logos/varshney-samaj.png |
+| [logo_wiley.svg](logo_wiley.svg) | logos/wiley.svg |
+| [logo_yau.png](logo_yau.png) | logos/yau.png |
+| [portrait_chetna.webp](portrait_chetna.webp) | rec/chetna.webp |
