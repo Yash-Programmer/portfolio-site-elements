@@ -1,370 +1,460 @@
 {
-  "asset_count": 139,
+  "asset_count": 148,
   "counts": {
-    "images": 113,
-    "videos": 20,
+    "images": 120,
+    "videos": 22,
     "other": 1,
     "pdfs": 5
   },
-  "total_bytes": 259937853,
+  "total_bytes": 238550409,
   "assets": [
     {
       "source": "frames/01_lodha/felicitation by vice chancellor, Somak Raychaudhury.jpg",
-      "file": "final_frames/01_lodha_certificate.jpg",
-      "bytes": 149974,
-      "sha256": "9555319c5a2a60c38e116b206154d0545609f6a2bf5840b92043dedca090ebb3"
+      "file": "final_frames/01_lodha_certificate.webp",
+      "bytes": 64524,
+      "sha256": "8136542496c34d49e95a4e15def2a6fd918ce05fbb18b4169a3c44406bf8f75e",
+      "source_bytes": 149974,
+      "source_sha256": "9555319c5a2a60c38e116b206154d0545609f6a2bf5840b92043dedca090ebb3"
     },
     {
       "source": "frames/01_lodha/VID-20240617-WA0014.mp4",
       "file": "final_frames/01_lodha_ceremony.mp4",
-      "bytes": 4796036,
-      "sha256": "f1f83775234497af3fec5a06aa926c39ad9f08a7f90f091e932f7216d4bcfca6"
+      "bytes": 4128214,
+      "sha256": "85c766e759fa87df1031f377b4fc995db149fbcabeb89539a8720f41f3eb109e",
+      "source_bytes": 4796036,
+      "source_sha256": "f1f83775234497af3fec5a06aa926c39ad9f08a7f90f091e932f7216d4bcfca6"
     },
     {
       "source": "frames/01_lodha/IMG-20240619-WA0024.jpg",
-      "file": "final_frames/01_lodha_friends.jpg",
-      "bytes": 537740,
-      "sha256": "ae0c548e72b8f45e2a2fc59d58be0dcdf0a51340e55bf8e4af75968d8ff80848"
+      "file": "final_frames/01_lodha_friends.webp",
+      "bytes": 506578,
+      "sha256": "c1667f5ecf710a97c0dfda9cc44d6a786abf7dc6089e51ea9dd8498376161d3c",
+      "source_bytes": 537740,
+      "source_sha256": "ae0c548e72b8f45e2a2fc59d58be0dcdf0a51340e55bf8e4af75968d8ff80848"
     },
     {
       "source": "frames/02_awards/1681887697659.jpg",
-      "file": "final_frames/02_awards_web_design.jpg",
-      "bytes": 104494,
-      "sha256": "8555eb3b04677f7b162ce7e237f92187cb6817200ac8f5e2324b3a05c7e6c77e"
+      "file": "final_frames/02_awards_web_design.webp",
+      "bytes": 93150,
+      "sha256": "64deedbf7e8a920a3610a34bc830557cc7339f2b9ab0107fd0d7d9e27d81f393",
+      "source_bytes": 104494,
+      "source_sha256": "8555eb3b04677f7b162ce7e237f92187cb6817200ac8f5e2324b3a05c7e6c77e"
     },
     {
       "source": "frames/02_awards/1710862641525.jpeg",
-      "file": "final_frames/02_awards_web_trophy.jpeg",
-      "bytes": 159348,
-      "sha256": "a0e6d2a6551939038fe5157f7689708442e765e8fe099fb62e8b93b7d125c68a"
+      "file": "final_frames/02_awards_web_trophy.webp",
+      "bytes": 176868,
+      "sha256": "336c6bd10b4e13d5647b610bdd4f4ca657b07b5d5c1bca96d2b3bf83f4a2b613",
+      "source_bytes": 159348,
+      "source_sha256": "a0e6d2a6551939038fe5157f7689708442e765e8fe099fb62e8b93b7d125c68a"
     },
     {
       "source": "frames/02_awards/1708665971661.jpg",
-      "file": "final_frames/02_awards_mindbox.jpg",
-      "bytes": 190186,
-      "sha256": "a2ae70652f47ec8b955ae2315bc985cee304ffff686dc30dd361143c3f7d39d9"
+      "file": "final_frames/02_awards_mindbox.webp",
+      "bytes": 184120,
+      "sha256": "dcee82afe66d14869220379af880dc62167eaf532029e9e185a74d494a84352a",
+      "source_bytes": 190186,
+      "source_sha256": "a2ae70652f47ec8b955ae2315bc985cee304ffff686dc30dd361143c3f7d39d9"
     },
     {
       "source": "frames/02_awards/1710610781524.jpeg",
-      "file": "final_frames/02_awards_certificates.jpeg",
-      "bytes": 136107,
-      "sha256": "380b57cd6706c2f18c0cc987bee748b736b86095813338ee277e4ea244fed398"
+      "file": "final_frames/02_awards_certificates.webp",
+      "bytes": 148418,
+      "sha256": "bf97aaaceee820181c2c51d51d37bdd4aac21859333183a6ff871f13593dc7c8",
+      "source_bytes": 136107,
+      "source_sha256": "380b57cd6706c2f18c0cc987bee748b736b86095813338ee277e4ea244fed398"
     },
     {
       "source": "frames/02_awards/1722221185695.jpeg",
-      "file": "final_frames/02_awards_stage.jpeg",
-      "bytes": 117155,
-      "sha256": "26d6adade67536d879c2353380dde06d4212afd9aa358db5604feef1152315f3"
+      "file": "final_frames/02_awards_stage.webp",
+      "bytes": 127392,
+      "sha256": "e5d408217a2ea296bb1d5a969d1175fe9638808eae18cd62c59b6e7feff9d0be",
+      "source_bytes": 117155,
+      "source_sha256": "26d6adade67536d879c2353380dde06d4212afd9aa358db5604feef1152315f3"
     },
     {
       "source": "frames/02_awards/1738585177244.jpeg",
-      "file": "final_frames/02_awards_trophy_team.jpeg",
-      "bytes": 169882,
-      "sha256": "a24268a40dc383f3bc611ee78c7ffbc489be9047a6d98a810003cee6fb52f0bf"
+      "file": "final_frames/02_awards_trophy_team.webp",
+      "bytes": 189606,
+      "sha256": "627ff9bb6fde8518110d25df1a3e58cbbb0c4b41067a3419dd619b5c8e5b98b9",
+      "source_bytes": 169882,
+      "source_sha256": "a24268a40dc383f3bc611ee78c7ffbc489be9047a6d98a810003cee6fb52f0bf"
     },
     {
       "source": "frames/02_awards/1746968018363.jpeg",
-      "file": "final_frames/02_awards_cabinet.jpeg",
-      "bytes": 128483,
-      "sha256": "06a5984751833cf511d5e671f7bb6e7648f2735ee08dfcb9feef39da3b5b97fd"
+      "file": "final_frames/02_awards_cabinet.webp",
+      "bytes": 126234,
+      "sha256": "209a001501173f75c87662662843361c822572f8bef25685a87619d250a80b5d",
+      "source_bytes": 128483,
+      "source_sha256": "06a5984751833cf511d5e671f7bb6e7648f2735ee08dfcb9feef39da3b5b97fd"
     },
     {
       "source": "frames/02_awards/IMG_1262.jpg",
-      "file": "final_frames/02_awards_mentors.jpg",
-      "bytes": 573399,
-      "sha256": "b7d78dc3568a24ff388133238393ee47b0cd34631cf5f740ad1794ce9d1ace07"
+      "file": "final_frames/02_awards_mentors.webp",
+      "bytes": 102708,
+      "sha256": "4a8d3018c91c1e9d9468d9ab1254d395daf02de2bb5a2cc1ee129d429bc76aab",
+      "source_bytes": 573399,
+      "source_sha256": "b7d78dc3568a24ff388133238393ee47b0cd34631cf5f740ad1794ce9d1ace07"
     },
     {
       "source": "frames/03_lodha_meeting/IMG_20250326_134226.jpg",
-      "file": "final_frames/03_lodha_portrait.jpg",
-      "bytes": 3306981,
-      "sha256": "3158a70d817997ca939a87f8fc91858d3efdfe09865db2a8a207081d87b3d73f"
+      "file": "final_frames/03_lodha_portrait.webp",
+      "bytes": 1075228,
+      "sha256": "b4f7dd431165d446b96a2aa48a36da3167b75bd55cb32c6332f0a4f506c6689b",
+      "source_bytes": 3306981,
+      "source_sha256": "3158a70d817997ca939a87f8fc91858d3efdfe09865db2a8a207081d87b3d73f"
     },
     {
       "source": "frames/03_lodha_meeting/Yash Varshney.mp4",
       "file": "final_frames/03_lodha_video_byte.mp4",
-      "bytes": 8260617,
-      "sha256": "ca4268acabf4a3f871abcaff2f03ba9b5a9803ca2d200f8ccc1e940854810024",
+      "bytes": 7548937,
+      "sha256": "03f9f61af9e8616bdd563d8eba73d9a73c3702fdc5e0d358cf545a5db7fec547",
       "source_bytes": 160319021,
       "source_sha256": "ef9e9a9deda11bc280b1b52c2c6811c8ed001f2f065cb6aaa7530c205b3d6066"
     },
     {
       "source": "frames/03_lodha_meeting/with Chavi & Satyam.jpg",
-      "file": "final_frames/03_lodha_panel.jpg",
-      "bytes": 3054238,
-      "sha256": "e692610ce6c83d876e62407fa8070d23bb49778e9ab9e1899af9e2415c2d95fb"
+      "file": "final_frames/03_lodha_panel.webp",
+      "bytes": 904244,
+      "sha256": "6141e8da4c1991efa1b2f86b90d4422b79d9f2994d2ff4920ea5d975a9a53142",
+      "source_bytes": 3054238,
+      "source_sha256": "e692610ce6c83d876e62407fa8070d23bb49778e9ab9e1899af9e2415c2d95fb"
     },
     {
       "source": "frames/04_campus/11.jpg",
-      "file": "final_frames/04_campus_telescopes.jpg",
-      "bytes": 191553,
-      "sha256": "a62c5a28ae49456d9fdac351cf2fc80df41d3cc1e55877e18d3295ec7c57017e"
+      "file": "final_frames/04_campus_telescopes.webp",
+      "bytes": 159880,
+      "sha256": "6a49af399b8cc4530a3527fd1513e8f8172b1f4b5d67f33a2c9bc3a782c45386",
+      "source_bytes": 191553,
+      "source_sha256": "a62c5a28ae49456d9fdac351cf2fc80df41d3cc1e55877e18d3295ec7c57017e"
     },
     {
       "source": "frames/04_campus/in hdfc library with friends.JPG",
-      "file": "final_frames/04_campus_library.jpg",
-      "bytes": 361023,
-      "sha256": "351393087d9b74fe393ce0714ebc260ea8850012be281b62e300161e42c41dbf"
+      "file": "final_frames/04_campus_library.webp",
+      "bytes": 139012,
+      "sha256": "354374a4dde9e9958b974820b53d3801866533894d682a4257e51f48f6f544ea",
+      "source_bytes": 361023,
+      "source_sha256": "351393087d9b74fe393ce0714ebc260ea8850012be281b62e300161e42c41dbf"
     },
     {
       "source": "frames/04_campus/with friends.jpg",
-      "file": "final_frames/04_campus_friends.jpg",
-      "bytes": 409529,
-      "sha256": "34e75d4242f8ce718cb84f081d0f0ed0509e0d829715a6992ba706092476e3b5"
+      "file": "final_frames/04_campus_friends.webp",
+      "bytes": 401452,
+      "sha256": "fff8e1e62f20b8b7271bf1b8713ddef2f2881b87c965713c31b545bcefaffd9e",
+      "source_bytes": 409529,
+      "source_sha256": "34e75d4242f8ce718cb84f081d0f0ed0509e0d829715a6992ba706092476e3b5"
     },
     {
       "source": "frames/04_campus/IMG-20240520-WA0001.jpg",
-      "file": "final_frames/04_campus_math_lecture.jpg",
-      "bytes": 115699,
-      "sha256": "3ea2cca84df9f09ee0984e0de4cf752ce2d381550445cc262b0d377a60bb6e34"
+      "file": "final_frames/04_campus_math_lecture.webp",
+      "bytes": 112208,
+      "sha256": "34660429bc092af3565ac05a54b0c6bda30a8d16c0e227fd7ac4176063f53916",
+      "source_bytes": 115699,
+      "source_sha256": "3ea2cca84df9f09ee0984e0de4cf752ce2d381550445cc262b0d377a60bb6e34"
     },
     {
       "source": "frames/04_campus/20240521_114908.jpg",
-      "file": "final_frames/04_campus_math_proof.jpg",
-      "bytes": 2979797,
-      "sha256": "9a601db40001999dfc8a35ce0bccb152a27947536fd66a74a7d3e6172c151559"
+      "file": "final_frames/04_campus_math_proof.webp",
+      "bytes": 628504,
+      "sha256": "09f39cf9e579c2cfbcab746fd50c0eef03a6f71f32d066a757529a92128129b7",
+      "source_bytes": 2979797,
+      "source_sha256": "9a601db40001999dfc8a35ce0bccb152a27947536fd66a74a7d3e6172c151559"
     },
     {
       "source": "frames/04_campus/Yash's Table.jpg",
-      "file": "final_frames/04_campus_table.jpg",
-      "bytes": 2254343,
-      "sha256": "fd90a27e2410b7564e9a06099e2409d67be54c846d1ec5ac984e12a820d8bdba"
+      "file": "final_frames/04_campus_table.webp",
+      "bytes": 532924,
+      "sha256": "9d05e1fe9e3f9ecc241e6f56573eacb4ee68a94d47542d4429ff3f9fa0d343e9",
+      "source_bytes": 2254343,
+      "source_sha256": "fd90a27e2410b7564e9a06099e2409d67be54c846d1ec5ac984e12a820d8bdba"
     },
     {
       "source": "frames/04_campus/siuuu2.mkv",
       "file": "final_frames/04_campus_badminton.mkv",
-      "bytes": 3736017,
-      "sha256": "e401036044f306db9a66ee165475f076fc4af36041984cd1e1f4084336ddb7dc",
+      "bytes": 3141614,
+      "sha256": "5c980ce284b8fd7b6107ef092d11eb9d94a0e4c85bff185c811b1bdef88150fc",
       "source_bytes": 123866659,
       "source_sha256": "8584ad9d7e54c755d9009302c854e797077ea0ac424d112cdc29ca109594b6d9"
     },
     {
       "source": "frames/05_samsung_finale/Felicitated by CEO of samsung at FInale, ITC maurya Ball room.jpg",
-      "file": "final_frames/05_samsung_felicitation.jpg",
-      "bytes": 528663,
-      "sha256": "8ce56b0f2c2d73014c154cbf5620d048f7f3f0a749ca430132b9d4b02faa0efb"
+      "file": "final_frames/05_samsung_felicitation.webp",
+      "bytes": 145198,
+      "sha256": "99692208bb3f4e8a34df0a8c1add0f3396bc829b2e24e87a96234fc8dc974102",
+      "source_bytes": 528663,
+      "source_sha256": "8ce56b0f2c2d73014c154cbf5620d048f7f3f0a749ca430132b9d4b02faa0efb"
     },
     {
       "source": "frames/05_samsung_finale/final with all leaders.jpg",
-      "file": "final_frames/05_samsung_leaders.jpg",
-      "bytes": 372299,
-      "sha256": "2c66cd7183da73c41cc37ad69552f1d6f2e360635cc09ef8617abe8228732f21"
+      "file": "final_frames/05_samsung_leaders.webp",
+      "bytes": 156456,
+      "sha256": "502136d60ab048013f1054b942768a12cbacf71f23c318d4c458377b6b2e8646",
+      "source_bytes": 372299,
+      "source_sha256": "2c66cd7183da73c41cc37ad69552f1d6f2e360635cc09ef8617abe8228732f21"
     },
     {
       "source": "frames/05_samsung_finale/Pitch Event.jpg",
-      "file": "final_frames/05_samsung_pitch.jpg",
-      "bytes": 368521,
-      "sha256": "0a780c196b78273f895064c67550654da5a5d1e0e93c440faa0e3f1d79201bb3"
+      "file": "final_frames/05_samsung_pitch.webp",
+      "bytes": 144072,
+      "sha256": "eb286d7ae4101ffdbb00d8e340890226f13c32bab92c0d8942452d2b89453493",
+      "source_bytes": 368521,
+      "source_sha256": "0a780c196b78273f895064c67550654da5a5d1e0e93c440faa0e3f1d79201bb3"
     },
     {
       "source": "frames/05_samsung_finale/trophy.jpg",
-      "file": "final_frames/05_samsung_trophy.jpg",
-      "bytes": 2476807,
-      "sha256": "8f93a4f40ca7ba23d986f29b3871397392a73bcee03ec6cb0e19bdf46c08fc3c"
+      "file": "final_frames/05_samsung_trophy.webp",
+      "bytes": 765676,
+      "sha256": "4b891330d2b5017b1788a0eb904692093f2523725a7ee67cec099f687e8a8520",
+      "source_bytes": 2476807,
+      "source_sha256": "8f93a4f40ca7ba23d986f29b3871397392a73bcee03ec6cb0e19bdf46c08fc3c"
     },
     {
       "source": "frames/06_fireside/1 -should be bigger than others.mp4",
       "file": "final_frames/06_fireside_01_opening.mp4",
-      "bytes": 4048971,
-      "sha256": "1b6ccabbc1effed2aa59e7931be2051a3e3e83568e67076a98f88862a89ddce9",
+      "bytes": 3540359,
+      "sha256": "87278029d9000fbf253cb99137b3847929fb88f57cb8df5e9d6d2b30b22051f7",
       "source_bytes": 30923356,
       "source_sha256": "389760b1af7f08d4eac786ce86c854b79413585c541ba305e868469c3414b7c6"
     },
     {
       "source": "frames/06_fireside/2.mp4",
       "file": "final_frames/06_fireside_02.mp4",
-      "bytes": 18804851,
-      "sha256": "b50902ad715d8d48dc3de470af4586d3be50df30a2d7357087ef5266e461be0e"
+      "bytes": 18166610,
+      "sha256": "dabda77eae08cf15b7e09aa83f4e0f7bc12ba11cd6c6846f3dfbca1eed2f2399",
+      "source_bytes": 18804851,
+      "source_sha256": "b50902ad715d8d48dc3de470af4586d3be50df30a2d7357087ef5266e461be0e"
     },
     {
       "source": "frames/06_fireside/3.mp4",
       "file": "final_frames/06_fireside_03.mp4",
-      "bytes": 8267444,
-      "sha256": "696f6ac3ce214243c12747100fbe1b93afe2112bc330a541b7aa0e23bca5ed1e"
+      "bytes": 7985622,
+      "sha256": "18c4e995f948baff889769f04125ea960b80cd37754857ba0153ca57d975951b",
+      "source_bytes": 8267444,
+      "source_sha256": "696f6ac3ce214243c12747100fbe1b93afe2112bc330a541b7aa0e23bca5ed1e"
     },
     {
       "source": "frames/06_fireside/4.mp4",
       "file": "final_frames/06_fireside_04.mp4",
-      "bytes": 16586938,
-      "sha256": "15cb6ef45e1b04fece4dbfcaf0e0495835090d08fbc212b96c891fa58d279f88"
+      "bytes": 16032018,
+      "sha256": "9f0614b0bd6cf2a82536b8776a63d9d1f802863ac25e104221e4220c84fbb078",
+      "source_bytes": 16586938,
+      "source_sha256": "15cb6ef45e1b04fece4dbfcaf0e0495835090d08fbc212b96c891fa58d279f88"
     },
     {
       "source": "frames/06_fireside/5.mp4",
       "file": "final_frames/06_fireside_05.mp4",
-      "bytes": 3531306,
-      "sha256": "380429eff0d034561c08b34849dd4271316c3146dad31decea2b4a98c89613ab",
+      "bytes": 3094334,
+      "sha256": "52efef582154be56437567ffa8fe491083ab25f76efb96cc9159d42a8e255f4e",
       "source_bytes": 26819232,
       "source_sha256": "bdd35bbef4386ae8e9790d02f82494d78bd84344bd89beebaa898701e3fa2b5f"
     },
     {
       "source": "frames/06_fireside/6.mp4",
       "file": "final_frames/06_fireside_06.mp4",
-      "bytes": 6657432,
-      "sha256": "72fe1986895b226d8863a3f53bef4849ecb9f1ae0c32c44b2674e96991d98413"
+      "bytes": 6435649,
+      "sha256": "8c08eab6550d554c08cb96dad5fd460baeaa8939b50326fd2f19bcbc302706b0",
+      "source_bytes": 6657432,
+      "source_sha256": "72fe1986895b226d8863a3f53bef4849ecb9f1ae0c32c44b2674e96991d98413"
     },
     {
       "source": "frames/06_fireside/7.mp4",
       "file": "final_frames/06_fireside_07.mp4",
-      "bytes": 6555009,
-      "sha256": "4e7aaefdb048a00ac8ee5bddaedc1b451e74cdac01739bb5ad83ece809861f92",
+      "bytes": 5863426,
+      "sha256": "e6779d62b9732e802d0dfa92b9ed1f17e55f51620a7cce218e66f0f57adbcfcf",
       "source_bytes": 42110292,
       "source_sha256": "d787a990ebb783cabf3dbe45593173823a2af4c205e60ef479f4145c2ae469c3"
     },
     {
       "source": "frames/07_fieldwork/WhatsApp Image 2026-08-31 at 10.21.23 PM (1).jpeg",
-      "file": "final_frames/07_fieldwork_villagers.jpeg",
-      "bytes": 194938,
-      "sha256": "caa1133091e0a6a1d9928caedb47b5f5f6e4f1a2d0f0a2a658275737668493b4"
+      "file": "final_frames/07_fieldwork_villagers.webp",
+      "bytes": 261928,
+      "sha256": "8edc5ae03044e6636b01ac66024ae6c9ebbb7d4d17ef719700ab5be59897c70f",
+      "source_bytes": 194938,
+      "source_sha256": "caa1133091e0a6a1d9928caedb47b5f5f6e4f1a2d0f0a2a658275737668493b4"
     },
     {
       "source": "frames/07_fieldwork/WhatsApp Image 2026-08-31 at 10.21.15 PM (1).jpeg",
-      "file": "final_frames/07_fieldwork_damaged_home.jpeg",
-      "bytes": 93692,
-      "sha256": "c6589ac973f339dbfe2ab2b9745d18d502f7c048271ad945a3ce1186dbf5f2b2"
+      "file": "final_frames/07_fieldwork_damaged_home.webp",
+      "bytes": 85080,
+      "sha256": "a8547cbb9afa9c92b1204fe54cdbc941f3cd7950c312068872bd40a29cf5dfce",
+      "source_bytes": 93692,
+      "source_sha256": "c6589ac973f339dbfe2ab2b9745d18d502f7c048271ad945a3ce1186dbf5f2b2"
     },
     {
       "source": "frames/07_fieldwork/WhatsApp Image 2026-08-31 at 10.21.20 PM (2).jpeg",
-      "file": "final_frames/07_fieldwork_crops.jpeg",
-      "bytes": 399802,
-      "sha256": "2eea67d88d19ed689603ca13e4a8f289f8a09cb45d713ae0c5bcaf2c61841fb8"
+      "file": "final_frames/07_fieldwork_crops.webp",
+      "bytes": 530562,
+      "sha256": "ab62773f5a44392f268b8761bb3c96662ae00d68d9b5cf81905138bf1c99ce8a",
+      "source_bytes": 399802,
+      "source_sha256": "2eea67d88d19ed689603ca13e4a8f289f8a09cb45d713ae0c5bcaf2c61841fb8"
     },
     {
       "source": "frames/07_fieldwork/WhatsApp Image 2026-08-31 at 10.21.22 PM (1).jpeg",
-      "file": "final_frames/07_fieldwork_wall_breach.jpeg",
-      "bytes": 133643,
-      "sha256": "204b375beb6648dc528f6c6d37604430057e05568656e3ab5e6e7a979b8ec00c"
+      "file": "final_frames/07_fieldwork_wall_breach.webp",
+      "bytes": 139514,
+      "sha256": "22240056131bee4456402d883d031aebfec4a0676aef5a608364845332cd631d",
+      "source_bytes": 133643,
+      "source_sha256": "204b375beb6648dc528f6c6d37604430057e05568656e3ab5e6e7a979b8ec00c"
     },
     {
       "source": "frames/07_fieldwork/WhatsApp Image 2026-08-31 at 10.21.21 PM (2).jpeg",
-      "file": "final_frames/07_fieldwork_belongings.jpeg",
-      "bytes": 91210,
-      "sha256": "2128c4efbe46bf04f75683ffde8b75b014de31fb52cb8e7c9e1370f39088b461"
+      "file": "final_frames/07_fieldwork_belongings.webp",
+      "bytes": 80832,
+      "sha256": "820714410cca011f2847f56a9a4497b2d7a22c308ff5c4109a8f6867a3a4527c",
+      "source_bytes": 91210,
+      "source_sha256": "2128c4efbe46bf04f75683ffde8b75b014de31fb52cb8e7c9e1370f39088b461"
     },
     {
       "source": "frames/07_fieldwork/WhatsApp Image 2026-08-31 at 10.21.18 PM (2).jpeg",
-      "file": "final_frames/07_fieldwork_paddy_field.jpeg",
-      "bytes": 184245,
-      "sha256": "8475593e7ddeb756046b4f75ae8701c7ef1954b7b5840db9d35cc1cd961516b3"
+      "file": "final_frames/07_fieldwork_paddy_field.webp",
+      "bytes": 212630,
+      "sha256": "d7145ba9c7f55f0b3048a3115ed9b51e0d43ffc1dcf19d5acdb90889ad56c63c",
+      "source_bytes": 184245,
+      "source_sha256": "8475593e7ddeb756046b4f75ae8701c7ef1954b7b5840db9d35cc1cd961516b3"
     },
     {
       "source": "frames/08_interviews/dikkat kya hai  (1).MOV",
       "file": "final_frames/08_interview_crop_raids.mov",
-      "bytes": 9149028,
-      "sha256": "954c53ef10efc177da50f25bd23ef80923d99d475d6cb153a637c8aa603ea919",
+      "bytes": 8752851,
+      "sha256": "e980d45ce3f12fa95f3fb0e3c4b1bfbf36ca4a1db2475d416d3f15d8399ae671",
       "source_bytes": 35805872,
       "source_sha256": "ba52e95c2fd9dccbc9d7978218701eea4ae28681cdeeceda6a39f615a80b2d2b"
     },
     {
       "source": "frames/08_interviews/RAAT MAI HATHI PROB - ARJUN BHUIYA   (1).MOV",
       "file": "final_frames/08_interview_night_visibility.mov",
-      "bytes": 10065940,
-      "sha256": "57a5700c9279cf5b94005829bb95801b375d8bfc2222de6a82dc143462255e58",
+      "bytes": 9742746,
+      "sha256": "32e3d37c02a7721d17412bcf3b2d834805bf229ca8965c68602a0d8e33e26d94",
       "source_bytes": 29365998,
       "source_sha256": "6226cfc340c60cf122321d20d8ca152b47ea6881f10af363fc454055a2334e44"
     },
     {
       "source": "frames/08_interviews/USE KRNA ISSE - BASIRRUDIN ANSARI  (1).MOV",
       "file": "final_frames/08_interview_forest_guard.mov",
-      "bytes": 4912279,
-      "sha256": "14d92502a924132fd23aedd3def3d1682720aff6c4f4741c5812f5733e964e2d",
+      "bytes": 4574745,
+      "sha256": "3fd404e8fc028095cffa732504f9fd2e37cb721af0da51f0853a08f9e9c924ec",
       "source_bytes": 40502622,
       "source_sha256": "8b3bffd298ef4f91ad3b59e7aff6e91dc7691b0b4f8589dd9e09bc41ea75b389"
     },
     {
       "source": "frames/09_science_fair/IMG-20251122-WA0038.jpg",
-      "file": "final_frames/09_science_fair_display.jpg",
-      "bytes": 1223410,
-      "sha256": "879901cf3eae33d1d4d435c70eeff2091954e6a2bcce5622b751f60c3bff891d"
+      "file": "final_frames/09_science_fair_display.webp",
+      "bytes": 1347816,
+      "sha256": "fdc9653d64768a2219cb5a048fa7ad95b97af035bb87cea5b6887b0adbf40193",
+      "source_bytes": 1223410,
+      "source_sha256": "879901cf3eae33d1d4d435c70eeff2091954e6a2bcce5622b751f60c3bff891d"
     },
     {
       "source": "frames/09_science_fair/2.jpg",
-      "file": "final_frames/09_science_fair_presentation.jpg",
-      "bytes": 134764,
-      "sha256": "9fefaa32acb2c9fcf0f8cff80348b2cdb96e7d0a3f972a0aefefa73f46c5d177"
+      "file": "final_frames/09_science_fair_presentation.webp",
+      "bytes": 138222,
+      "sha256": "9f8eee4a5c3bfe1e30f76a04dbc0b04ca9da555b8428624423c719f6d132e7a4",
+      "source_bytes": 134764,
+      "source_sha256": "9fefaa32acb2c9fcf0f8cff80348b2cdb96e7d0a3f972a0aefefa73f46c5d177"
     },
     {
       "source": "frames/10_football/Outdoor Football Match with Players 7 and 82.png",
-      "file": "final_frames/10_football_midfield.png",
-      "bytes": 2730922,
-      "sha256": "92686a63e109045dd2a401ebf7d6afa32bd8b104963e09694759107dab883522"
+      "file": "final_frames/10_football_midfield.webp",
+      "bytes": 300544,
+      "sha256": "b59c42166ea32a017ed00fd316c560b203c6ca87646a3a7decc500a68cea6ec0",
+      "source_bytes": 2730922,
+      "source_sha256": "92686a63e109045dd2a401ebf7d6afa32bd8b104963e09694759107dab883522"
     },
     {
       "source": "frames/10_football/IMG_20250902_152948.jpg",
-      "file": "final_frames/10_technoxian_flag.jpg",
-      "bytes": 403989,
-      "sha256": "f76ac1a8063648e45f2367fe5ae6dce2b6f7fbda165d9ddc7a4f3244417b251c"
+      "file": "final_frames/10_technoxian_flag.webp",
+      "bytes": 174284,
+      "sha256": "579ea259c6c36394c5a9468326100df3def07d9a3889211596811113e013cf69",
+      "source_bytes": 403989,
+      "source_sha256": "f76ac1a8063648e45f2367fe5ae6dce2b6f7fbda165d9ddc7a4f3244417b251c"
     },
     {
       "source": "frames/11_bootcamp/With CEO of Samsung at Samsung Headquarters in gurugram, JongBum Park.jpg",
-      "file": "final_frames/11_bootcamp_samsung_ceo.jpg",
-      "bytes": 1004192,
-      "sha256": "873fdf352bd8147f1aafd674563e3628e36eced8785ae7240135de5f20bbde3d"
+      "file": "final_frames/11_bootcamp_samsung_ceo.webp",
+      "bytes": 555612,
+      "sha256": "8b2d08aeff36bd5f733e90af948312ea8ff8be21d61d722259a6d1e9d4f7ef78",
+      "source_bytes": 1004192,
+      "source_sha256": "873fdf352bd8147f1aafd674563e3628e36eced8785ae7240135de5f20bbde3d"
     },
     {
       "source": "frames/11_bootcamp/with CSR head of samsung, and VP of samsung.JPG",
-      "file": "final_frames/11_bootcamp_samsung_leaders.jpg",
-      "bytes": 685443,
-      "sha256": "f1604f8d5d222d084950757be7f9bc8797c6a30cdc780032cd6a72c5fc710145",
+      "file": "final_frames/11_bootcamp_samsung_leaders.webp",
+      "bytes": 274624,
+      "sha256": "b1e5404f4cc59f7390a7b4d78e5c9fb4a01e0b9fef52361bae790c22f6891a4f",
       "source_bytes": 22280350,
       "source_sha256": "472e27490ebbf8b32dd74ce121a3b3aaa2a771381f2645c2570238cb7acb8565"
     },
     {
       "source": "frames/11_bootcamp/At the top40 pitch, at IIT DELHI.png",
-      "file": "final_frames/11_bootcamp_iit_pitch.png",
-      "bytes": 3316818,
-      "sha256": "d86b5fca30c68d251fbf6b7d08fd57fb9f1e3d7aad563812db9a58bd1a94ba8f",
+      "file": "final_frames/11_bootcamp_iit_pitch.webp",
+      "bytes": 437234,
+      "sha256": "931705fa3f16003e0091b0118ba0aff290b303fcbf1e9cbfa35c63a1903ad0f0",
       "source_bytes": 22581767,
       "source_sha256": "9077105ebfb22ec2c1a6962ec0a8431752df5e005d41db4168811a36f44795f4"
     },
     {
       "source": "frames/11_bootcamp/IIT delhi entry image.jpg",
-      "file": "final_frames/11_bootcamp_iit_entry.jpg",
-      "bytes": 303718,
-      "sha256": "525907c58b6abcccdad6566e9d3c6a75fdb7c8e625c391049a1e70c2979f6ad1"
+      "file": "final_frames/11_bootcamp_iit_entry.webp",
+      "bytes": 155434,
+      "sha256": "728634eaa1ab59983123f15b71f0f3ba25d4473c0c2e46d4e7d66b9c0cf76f05",
+      "source_bytes": 303718,
+      "source_sha256": "525907c58b6abcccdad6566e9d3c6a75fdb7c8e625c391049a1e70c2979f6ad1"
     },
     {
       "source": "frames/11_bootcamp/IMG_3401_result_result.png",
-      "file": "final_frames/11_bootcamp_cohort.png",
-      "bytes": 1600494,
-      "sha256": "b2113b115b5d693c488cba5cd7a6dfabb1c4b7f22298c2420168ed34cb3c5c1a"
+      "file": "final_frames/11_bootcamp_cohort.webp",
+      "bytes": 158236,
+      "sha256": "da0ed6f8b7c2b7858003d65dabc514f75a97d37ff7ba84dcff74e293010478b3",
+      "source_bytes": 1600494,
+      "source_sha256": "b2113b115b5d693c488cba5cd7a6dfabb1c4b7f22298c2420168ed34cb3c5c1a"
     },
     {
       "source": "frames/12_early_yash/IMG_4180.JPG",
-      "file": "final_frames/12_early_yash_coding.jpg",
-      "bytes": 467850,
-      "sha256": "ef64c9ad141b0fa85c7a2a9c5947ca8f4b9d549d468e86f8966f3f6633566f86"
+      "file": "final_frames/12_early_yash_coding.webp",
+      "bytes": 167668,
+      "sha256": "902acfedc6c3c423dd161e4ac736f1afacb1c48a15f3292a5357b3d1cb74a62f",
+      "source_bytes": 467850,
+      "source_sha256": "ef64c9ad141b0fa85c7a2a9c5947ca8f4b9d549d468e86f8966f3f6633566f86"
     },
     {
       "source": "frames/12_early_yash/IMG_4129.JPG",
-      "file": "final_frames/12_early_yash_desk.jpg",
-      "bytes": 252561,
-      "sha256": "4b70a85d6678257e637741ed6180871b7275642861ede626d6ee7c62367cfc12"
+      "file": "final_frames/12_early_yash_desk.webp",
+      "bytes": 93384,
+      "sha256": "cf5687f8ac1538338f1948010b3c5f2edd51eb94f3fd2800561f1f60260ad8db",
+      "source_bytes": 252561,
+      "source_sha256": "4b70a85d6678257e637741ed6180871b7275642861ede626d6ee7c62367cfc12"
     },
     {
       "source": "frames/12_early_yash/Working On Python _ Python _ PyCharm _ Class V-C _ Gurukul The School _ Created By Yash Varshney - Trim.mp4",
       "file": "final_frames/12_python_lesson_01.mp4",
-      "bytes": 16656403,
-      "sha256": "6176d03206498b838fb303c99d8d7937407e1208b5c34dc5d48c9c800558c135"
+      "bytes": 15626292,
+      "sha256": "5b7d3f335029434a803ffc0414821504d374d3eb116f1c46ebb19b6b4afb55f2",
+      "source_bytes": 16656403,
+      "source_sha256": "6176d03206498b838fb303c99d8d7937407e1208b5c34dc5d48c9c800558c135"
     },
     {
       "source": "frames/12_early_yash/Working On Python _ Part-2 _ Python _ PyCharm _ Class V-C _ GTS _ Created By Yash Varshney - Trim.mp4",
       "file": "final_frames/12_python_lesson_02.mp4",
-      "bytes": 15037606,
-      "sha256": "6ddf69ea39dec6422944067975baf58a252d3bf41445fd1ecaa9e524764613a5"
+      "bytes": 14106580,
+      "sha256": "20f43e6d6682040c759375584a2c2463264c7e80fb0f533d1b9ea8614d02a618",
+      "source_bytes": 15037606,
+      "source_sha256": "6ddf69ea39dec6422944067975baf58a252d3bf41445fd1ecaa9e524764613a5"
     },
     {
       "source": "frames/12_early_yash/Working On Python _ Part -3 _ Python _ PyCharm _ Class 5 _ GTS  _ Yash Varshney Creativities _ - Trim.mp4",
       "file": "final_frames/12_python_lesson_03.mp4",
-      "bytes": 16453946,
-      "sha256": "53dc88b21e883150deb5b2f5e8e0ed509f71a628bd7adbf34b8eca7765206d89",
+      "bytes": 15139945,
+      "sha256": "b16ae90db29bf414bd52eec310b2fe03ede4c786333cce73cad8adef92d9af97",
       "source_bytes": 195390536,
       "source_sha256": "c7f01cf098e07f4e9ae87236d5d3154d3912397805f6dba10de207855bbbc592"
     },
     {
       "source": "frames/13_secret/468557728_10162813222238840_5761373512358625827_n.jpg",
-      "file": "final_frames/13_secret_original.jpg",
-      "bytes": 241085,
-      "sha256": "31e30e6822aaa14b12b27fcfd13b96e4f8af1a0fbfcd1011b292132618ea62f7"
+      "file": "final_frames/13_secret_original.webp",
+      "bytes": 288656,
+      "sha256": "a7ddf1ae3896493111f8910545e45e322a243777dc78b77371193260739b6ad4",
+      "source_bytes": 241085,
+      "source_sha256": "31e30e6822aaa14b12b27fcfd13b96e4f8af1a0fbfcd1011b292132618ea62f7"
     },
     {
       "source": "frames/DIRECTORY_MAP.md",
@@ -381,8 +471,8 @@
     {
       "source": "gallery.mp4",
       "file": "final_frames/gallery_intro.mp4",
-      "bytes": 15208216,
-      "sha256": "8a4472bce4e865de51d495cb139e01a7a97c3bb89dea180076184a130c9a4c66",
+      "bytes": 13966107,
+      "sha256": "45da425c69e2e1b7c238c85574a6445ea9732b38695c838ba5d69a660f70d114",
       "source_bytes": 56986951,
       "source_sha256": "b6007af882916c68fd9677bae277a7dc0bf5098b7ceda1c8314715cdcc584781"
     },
@@ -413,224 +503,264 @@
     {
       "source": "frames/05_samsung_finale/put this video in samsung finale section, here i am explaining the problme statement with more clarity with the case study of palamu tiger reserve maps.mp4",
       "file": "final_frames/05_samsung_pitch_palamu.mp4",
-      "bytes": 17260270,
-      "sha256": "979119c4a9aac9a6cee95bfaf501d2b52c437c8b671197ca450527fbe53e3113"
+      "bytes": 16694340,
+      "sha256": "ffb449544cb796943f53a537d453ab85999fc922b5b200de040b801057310e9d",
+      "source_bytes": 17260270,
+      "source_sha256": "979119c4a9aac9a6cee95bfaf501d2b52c437c8b671197ca450527fbe53e3113"
     },
     {
       "source": "frames/02_awards/ATL Fest at AMbience public school, delhi, runner up position with my teammate tranav tyagi.jpg",
-      "file": "final_frames/02_awards_atl_ambience.jpg",
-      "bytes": 1029689,
-      "sha256": "9e66eddb45f9b0b35f4a0ad65e1b84266f87bbaa7d4a0c0a0406d71abede222e"
+      "file": "final_frames/02_awards_atl_ambience.webp",
+      "bytes": 1227634,
+      "sha256": "dc310c66af01f5437610c75435f3abc5ba4573f9d79e9c69a38b6838da1873bb",
+      "source_bytes": 1029689,
+      "source_sha256": "9e66eddb45f9b0b35f4a0ad65e1b84266f87bbaa7d4a0c0a0406d71abede222e"
     },
     {
       "source": "frames/02_awards/kechnovation interschool techfest at khaitan public school, chilling with the first prize with my teammate tarang .jpg",
-      "file": "final_frames/02_awards_kechnovation_khaitan.jpg",
-      "bytes": 1413694,
-      "sha256": "cca62e06f6f7a46abb760d8b0fadedf2766192ae7153d966b762841b63711ac7"
+      "file": "final_frames/02_awards_kechnovation_khaitan.webp",
+      "bytes": 1744080,
+      "sha256": "f01c92d030e1e51f78cad83ba5dbbb87564e6a1aa10179337e5cc4c282bea6b0",
+      "source_bytes": 1413694,
+      "source_sha256": "cca62e06f6f7a46abb760d8b0fadedf2766192ae7153d966b762841b63711ac7"
     },
     {
       "source": "frames/02_awards/winner at kechnovation interschool techfest yet again just next year with tarang on stage.jpg",
-      "file": "final_frames/02_awards_kechnovation_stage.jpg",
-      "bytes": 855476,
-      "sha256": "be4e43b02a2e508511a82d4368acb115dde4082936f486f67675a3c3c3d6a68b"
+      "file": "final_frames/02_awards_kechnovation_stage.webp",
+      "bytes": 755676,
+      "sha256": "e25c8cd68028e5133dfb96599bddb447096ec428739a1dc3567019b0a474cd93",
+      "source_bytes": 855476,
+      "source_sha256": "be4e43b02a2e508511a82d4368acb115dde4082936f486f67675a3c3c3d6a68b"
     },
     {
       "source": "frames/02_awards/winner at infinitus techfest at delhi public school, ghaziabad.jpg",
-      "file": "final_frames/02_awards_infinitus_dps.jpg",
-      "bytes": 145725,
-      "sha256": "e9a67f1ae0c1625fbfb8e096f509f5f560d6c1b62665a8bdda7370a989a2d8dc"
+      "file": "final_frames/02_awards_infinitus_dps.webp",
+      "bytes": 164976,
+      "sha256": "ecb3d62c76504c12a4b900ae336085059c51fc3dd6728318728e64b1a8024d1f",
+      "source_bytes": 145725,
+      "source_sha256": "e9a67f1ae0c1625fbfb8e096f509f5f560d6c1b62665a8bdda7370a989a2d8dc"
     },
     {
       "source": "new/program partners (put in winning 50 lakh one).jpg",
-      "file": "final_frames/05_samsung_partners.jpg",
-      "bytes": 862642,
-      "sha256": "b702be57a4485c10cda9da94ddaeeca4cf7cc050b3adec34c606b293a014cc0d"
+      "file": "final_frames/05_samsung_partners.webp",
+      "bytes": 309100,
+      "sha256": "ba9d508847f4a8474ab94867affc64a90e1a0f284b95b1e09dd0f15a625446c3",
+      "source_bytes": 862642,
+      "source_sha256": "b702be57a4485c10cda9da94ddaeeca4cf7cc050b3adec34c606b293a014cc0d"
     },
     {
       "source": "new/at the samsung research institute in noida (put in samsung top 40 ).jpg",
-      "file": "final_frames/11_bootcamp_sri_noida.jpg",
-      "bytes": 921198,
-      "sha256": "7460fc2dbb1e648b5c1e13d86ad73b8dc6aa5ea1c6a4902188c413754d93d8b8"
+      "file": "final_frames/11_bootcamp_sri_noida.webp",
+      "bytes": 1112140,
+      "sha256": "ee14085854ce024d97dd523e178bce34645c8e3199275865cf55ad80bf241306",
+      "source_bytes": 921198,
+      "source_sha256": "7460fc2dbb1e648b5c1e13d86ad73b8dc6aa5ea1c6a4902188c413754d93d8b8"
     },
     {
       "source": "new/yash at the national pitch event (put in top40 bootcamp one).png",
-      "file": "final_frames/11_bootcamp_national_pitch.jpg",
-      "bytes": 493992,
-      "sha256": "a3554592ebfafc8b1b3572cb1b5809324c040d58651cc9562db97ddd3a4b78f1",
+      "file": "final_frames/11_bootcamp_national_pitch.webp",
+      "bytes": 412076,
+      "sha256": "db93d86886be47ee0ad4d380e1d5d591e9111a91f8037273e6d8e9f3e77a7acb",
       "source_bytes": 20952227,
       "source_sha256": "a6a245729eff362db9eb2765a856a7790367544f0d7d283fa13600f04b68cd4a"
     },
     {
       "source": "bts/lodha genius mumbai meet/Delhiites check-in.jpg",
-      "file": "final_frames/bts_02_mumbai_checkin.jpg",
-      "bytes": 3253435,
-      "sha256": "253d4a2c477f370fb641b910163071156bfd57d6d29edba1ef56569dd8877aa3"
+      "file": "final_frames/bts_02_mumbai_checkin.webp",
+      "bytes": 1047876,
+      "sha256": "a81f9661ed0ae1b14a46ec54023c3efdd512f782a2e3a3cfc9c26f732b6d9855",
+      "source_bytes": 3253435,
+      "source_sha256": "253d4a2c477f370fb641b910163071156bfd57d6d29edba1ef56569dd8877aa3"
     },
     {
       "source": "bts/lodha genius mumbai meet/mumbai view at eve from my window seat.jpg",
-      "file": "final_frames/bts_02_mumbai_window.jpg",
-      "bytes": 1872324,
-      "sha256": "66d722edf30ff77f8444fcdce3f29706282912de5578e936fe77c2f81f6fc3c7"
+      "file": "final_frames/bts_02_mumbai_window.webp",
+      "bytes": 411830,
+      "sha256": "0c131915a502609a0f95bc298345f52a110a378645575fa494c63bb09c285550",
+      "source_bytes": 1872324,
+      "source_sha256": "66d722edf30ff77f8444fcdce3f29706282912de5578e936fe77c2f81f6fc3c7"
     },
     {
       "source": "bts/lodha genius mumbai meet/welcome board at the ball room entry.jpg",
-      "file": "final_frames/bts_02_mumbai_welcome.jpg",
-      "bytes": 1238654,
-      "sha256": "7efdc2caaaa07cfacfae5609c6a946b58e861cf4bf010615f86a53442fb9a7d6"
+      "file": "final_frames/bts_02_mumbai_welcome.webp",
+      "bytes": 242744,
+      "sha256": "91fa023363983463c703e4a99155e6b2e53bc14e44493fe98f4db861f866d194",
+      "source_bytes": 1238654,
+      "source_sha256": "7efdc2caaaa07cfacfae5609c6a946b58e861cf4bf010615f86a53442fb9a7d6"
     },
     {
       "source": "bts/lodha genius mumbai meet/rank away from hotel to chowpatty.jpg",
-      "file": "final_frames/bts_02_mumbai_chowpatty.jpg",
-      "bytes": 3230931,
-      "sha256": "04870a1a386fcc8c52f8edc1cc883407b94a3d76153af8313ff974924ae2a4c4"
+      "file": "final_frames/bts_02_mumbai_chowpatty.webp",
+      "bytes": 1131632,
+      "sha256": "90d9e57c4d350b8675e75b89281893d6e29ac9a94c493b38067ae3a60eb9ffc1",
+      "source_bytes": 3230931,
+      "source_sha256": "04870a1a386fcc8c52f8edc1cc883407b94a3d76153af8313ff974924ae2a4c4"
     },
     {
       "source": "bts/lodha genius mumbai meet/enjoying chuski with dad.jpg",
-      "file": "final_frames/bts_02_mumbai_chuski.jpg",
-      "bytes": 251854,
-      "sha256": "bf688375632b5394f557b453ff251e86175cdffe2e6c9dc11bbca9b7b354419e",
+      "file": "final_frames/bts_02_mumbai_chuski.webp",
+      "bytes": 227680,
+      "sha256": "91920e3ed65613ce7e8c106f82b735d3f59c6de26834f2fe3e20505efabcf03a",
       "source_bytes": 7729278,
       "source_sha256": "a956fae118857590aae7feae14f5e31b037975831939e59e7653f7a68f3035ba"
     },
     {
       "source": "bts/samsung top20/entry at itc maurya.jpg",
-      "file": "final_frames/bts_04_top20_itc_entry.jpg",
-      "bytes": 362982,
-      "sha256": "614fe26ac1c449a2b4d8552831b73f03f82cbc1f8286971c984cf1fc17d12e02",
+      "file": "final_frames/bts_04_top20_itc_entry.webp",
+      "bytes": 357040,
+      "sha256": "9f6a6a01e7df4a3362611dfbfc1f1753fcb4b17598531b9de35f15b692cf3eb2",
       "source_bytes": 11086227,
       "source_sha256": "b2d249fb7c0e7eaaf59a426670acce8dca5a34535039719a730270d310418b34"
     },
     {
       "source": "bts/samsung top20/breakfast, energy loading.jpg",
-      "file": "final_frames/bts_04_top20_breakfast.jpg",
-      "bytes": 2375160,
-      "sha256": "9443496fcc6fb4e2f96ec79c06340022852e0149c500810ce102a06c14153435"
+      "file": "final_frames/bts_04_top20_breakfast.webp",
+      "bytes": 946982,
+      "sha256": "be3e54eb79be2d4da6585f9dde8a6e60d2134a9e09a4799b607da58208b5a7f6",
+      "source_bytes": 2375160,
+      "source_sha256": "9443496fcc6fb4e2f96ec79c06340022852e0149c500810ce102a06c14153435"
     },
     {
       "source": "bts/samsung top20/rehearsing at morning before pitch event.HEIC",
-      "file": "final_frames/bts_04_top20_rehearsing.jpg",
-      "bytes": 553430,
-      "sha256": "d3fbb1605e9062dd3e35c599fc8f17d61640ba3c30b2976f83d99c0841456fbb",
+      "file": "final_frames/bts_04_top20_rehearsing.webp",
+      "bytes": 449420,
+      "sha256": "bde8999c1f9b9973b884e3dc175856759ccba4b5c360db531ebb9a8fd46460f4",
       "source_bytes": 3578287,
       "source_sha256": "86af1f46d5c03c41dc173cc20128009b6fa32ee6a86d3d015caded087fd053a5"
     },
     {
       "source": "bts/samsung top20/with dad at the pitch event.jpg",
-      "file": "final_frames/bts_04_top20_dad.jpg",
-      "bytes": 500136,
-      "sha256": "a1b677869eaabd7532480393451ef21986ad040d21573da76e841cc25d716faf"
+      "file": "final_frames/bts_04_top20_dad.webp",
+      "bytes": 229726,
+      "sha256": "54db1f9533ce53211fab3dd08d9f3fbf4f819764e7fbd4bfba00057648735a1e",
+      "source_bytes": 500136,
+      "source_sha256": "a1b677869eaabd7532480393451ef21986ad040d21573da76e841cc25d716faf"
     },
     {
       "source": "bts/samsung top20/recieved prototyping grant.HEIC",
-      "file": "final_frames/bts_04_top20_grant.jpg",
-      "bytes": 342052,
-      "sha256": "08edc70692128343bb1e698cbdaacb866dd7a9fab5af79d35ef85e23ced41a2f",
+      "file": "final_frames/bts_04_top20_grant.webp",
+      "bytes": 268168,
+      "sha256": "03f990d2286847d6d5e9ba8038f6111d19cadc0936bbe63659dcefbbd6861b90",
       "source_bytes": 2712023,
       "source_sha256": "a300a48137b6ef2fd6659e21fe917189f6cdf98138a154a16ea9d14bbdf77ae5"
     },
     {
       "source": "bts/samsung top20/framed some photographs.jpg",
-      "file": "final_frames/bts_04_top20_framed.jpg",
-      "bytes": 2651495,
-      "sha256": "9e25ffda6af56e54bc7e3a00f57a51b94502390a179bb7e4dda292547937995c"
+      "file": "final_frames/bts_04_top20_framed.webp",
+      "bytes": 1012088,
+      "sha256": "e7ad009584dddd0e8fcb3cd9f2162816ea34a7e16fdce9a5fe03d0af5eaa92f0",
+      "source_bytes": 2651495,
+      "source_sha256": "9e25ffda6af56e54bc7e3a00f57a51b94502390a179bb7e4dda292547937995c"
     },
     {
       "source": "bts/samsung top20/got crazy after winning.jpg",
-      "file": "final_frames/bts_04_top20_crazy.jpg",
-      "bytes": 1055981,
-      "sha256": "ada8a264e9b924da57655e6e5928ccb866fb10a5764fc04fdd63078481fe5007"
+      "file": "final_frames/bts_04_top20_crazy.webp",
+      "bytes": 902220,
+      "sha256": "5a07f4483950de520647eab71026a3a311731cf66f271e58a5134f7279630e22",
+      "source_bytes": 1055981,
+      "source_sha256": "ada8a264e9b924da57655e6e5928ccb866fb10a5764fc04fdd63078481fe5007"
     },
     {
       "source": "bts/samsung top20/happy with prize with avi.HEIC",
-      "file": "final_frames/bts_04_top20_prize_avi.jpg",
-      "bytes": 243024,
-      "sha256": "23a1d3c4e7476b4a34eb626ad87dda85ec7617d7ef11a91068f8cf0c9143ce21",
+      "file": "final_frames/bts_04_top20_prize_avi.webp",
+      "bytes": 185408,
+      "sha256": "27c1bc35156114f1be571e9abb0cb928269f838df30d104c86bf5f73abb6ae16",
       "source_bytes": 1450115,
       "source_sha256": "f35f0aed370a5ca8e1b643a6a2a4c519206319d083fa83926dece5765cdba4ea"
     },
     {
       "source": "bts/samsung top20/got interviewed by dollysingh fuhh.jpg",
-      "file": "final_frames/bts_04_top20_dollysingh.jpg",
-      "bytes": 120375,
-      "sha256": "b9156c77ba0962b479e45e28888faf81ee12b0e3f0f6c75cb3d3fe90647bf851"
+      "file": "final_frames/bts_04_top20_dollysingh.webp",
+      "bytes": 110406,
+      "sha256": "a05494a67db99c56acf71c13ba48f646cc9774e2e97f1c1ea2e3088bbaabbd92",
+      "source_bytes": 120375,
+      "source_sha256": "b9156c77ba0962b479e45e28888faf81ee12b0e3f0f6c75cb3d3fe90647bf851"
     },
     {
       "source": "bts/samsung top20/met animesh kujur, fastest 200m in india.HEIC",
-      "file": "final_frames/bts_04_top20_animesh.jpg",
-      "bytes": 357940,
-      "sha256": "abb209927dc8b04f4265390f3df8872e4a15a657b332c784e9034d96fac91095",
+      "file": "final_frames/bts_04_top20_animesh.webp",
+      "bytes": 272888,
+      "sha256": "21bf52df8f6faa72a24daa1a7cc404d5490384afba27f8621764bc8218e74f09",
       "source_bytes": 2825194,
       "source_sha256": "ac3112d04a4821f5426172bda24f10db61f44b9caf92931691cc48fb635bb80d"
     },
     {
       "source": "bts/samsung top20/met the fastest man in india gurindervir.jpg",
-      "file": "final_frames/bts_04_top20_gurindervir.jpg",
-      "bytes": 113981,
-      "sha256": "aa06738232ef5556bad139a6ef53b6f2d3646a745d0661bde573d7504c6c6cf1"
+      "file": "final_frames/bts_04_top20_gurindervir.webp",
+      "bytes": 78562,
+      "sha256": "8ef3e58d8c61f0d55680ccaa172dc57dccc6cc54e50edc8054b69f724165ff66",
+      "source_bytes": 113981,
+      "source_sha256": "aa06738232ef5556bad139a6ef53b6f2d3646a745d0661bde573d7504c6c6cf1"
     },
     {
       "source": "bts/samsung top20/annoying my teammate at night with flashlight.HEIC",
-      "file": "final_frames/bts_04_top20_flashlight.jpg",
-      "bytes": 206807,
-      "sha256": "fbe7025dbd9b6772a30b4436e35023e996788cdb372dbd24ccb77ec1df6ae80e",
+      "file": "final_frames/bts_04_top20_flashlight.webp",
+      "bytes": 164828,
+      "sha256": "8ebb92aff5f4304a09b4251e06ebea3d5009bf1a1ac3951419dccf8f5d7de8f0",
       "source_bytes": 1492286,
       "source_sha256": "38dd8b39d9320c4933aebc3aab6cec24b7dff9d3f68106448c372899fdd5d91f"
     },
     {
       "source": "bts/samsung top20/last day, so sad.jpg",
-      "file": "final_frames/bts_04_top20_last_day.jpg",
-      "bytes": 302215,
-      "sha256": "70cf9fcabb617ab88d7effbb1c97a5031a475f1f0dc0dd4932e07c6f34b334f8",
+      "file": "final_frames/bts_04_top20_last_day.webp",
+      "bytes": 276400,
+      "sha256": "cefde87803251d637bf6e93d7b113e6626af290bc059cce75157e2bcc2444c8d",
       "source_bytes": 2444388,
       "source_sha256": "dbecdd4d35b74352980a133f6a1e791a0b12f422dfe6c2fa0d381a265e719fa0"
     },
     {
       "source": "bts/science exhibition/my teammate tarang presenting project.jpg",
-      "file": "final_frames/bts_08_scifair_tarang.jpg",
-      "bytes": 159312,
-      "sha256": "6129df1b421eaedcd65b74061898b494f901dbde70e3a5f20aa0cb487287bd4b"
+      "file": "final_frames/bts_08_scifair_tarang.webp",
+      "bytes": 182388,
+      "sha256": "291e7cb0c557eaf691bf7f786760f02bcc974fcfc3ca47687f88f0a167dc1532",
+      "source_bytes": 159312,
+      "source_sha256": "6129df1b421eaedcd65b74061898b494f901dbde70e3a5f20aa0cb487287bd4b"
     },
     {
       "source": "bts/science exhibition/with the juries of science exhibition.jpg",
-      "file": "final_frames/bts_08_scifair_juries.jpg",
-      "bytes": 107149,
-      "sha256": "bd44f34c4af29b88b9a2ebe03b07875b8efc71b91938a0fef85cc5a7cd32025e"
+      "file": "final_frames/bts_08_scifair_juries.webp",
+      "bytes": 113626,
+      "sha256": "ee8d8dd45ec6b61a1de2cb6027e961130f4e0282e3aabbea067e8a70afb0d629",
+      "source_bytes": 107149,
+      "source_sha256": "bd44f34c4af29b88b9a2ebe03b07875b8efc71b91938a0fef85cc5a7cd32025e"
     },
     {
       "source": "bts/science exhibition/lunch break with teacher mentors.jpg",
-      "file": "final_frames/bts_08_scifair_lunch.jpg",
-      "bytes": 1135286,
-      "sha256": "448e1224aab2644432bd0ad7702f368c04d9caa069670e56d14a2f4893168222"
+      "file": "final_frames/bts_08_scifair_lunch.webp",
+      "bytes": 668980,
+      "sha256": "1dc819aa4059f581ce7ac0513c37fb56576e49a17e4b898d509ba00551b4520b",
+      "source_bytes": 1135286,
+      "source_sha256": "448e1224aab2644432bd0ad7702f368c04d9caa069670e56d14a2f4893168222"
     },
     {
       "source": "bts/samsung top40/enjoying in bus from the blr airport to hotel.png",
-      "file": "final_frames/bts_10_top40_blr_bus.jpg",
-      "bytes": 314663,
-      "sha256": "e97c50bf7f074e913625cb570030134b51cd7afbcb088bc9b85517307b21b33e",
+      "file": "final_frames/bts_10_top40_blr_bus.webp",
+      "bytes": 234710,
+      "sha256": "db3bef577ebd004a69771eeb866ecce48358a03d88f276f68ce00de6b7b9f8a8",
       "source_bytes": 9337578,
       "source_sha256": "ed57e999ef6159db203ca4598a7d0e4c7fdd7255a749f0d8cd2dc56029fcc6a3"
     },
     {
       "source": "bts/samsung top40/one of my peers facing headache due to exhaustive lectures.png",
-      "file": "final_frames/bts_10_top40_headache.jpg",
-      "bytes": 375059,
-      "sha256": "ec82882abc1496c4f037b1314c4879f818f96025a379c5a55770300215acea22",
+      "file": "final_frames/bts_10_top40_headache.webp",
+      "bytes": 303302,
+      "sha256": "416759372b973da16ad4da085d6b4b14940a268c9c0790bb6e848e6f1391b592",
       "source_bytes": 9280133,
       "source_sha256": "ad9f1a649cb04d33b73a2eaf1daece85122fac3559fd013a6a38d7c4778f6276"
     },
     {
       "source": "bts/samsung top40/putting absolute highest contribution in group projects.png",
-      "file": "final_frames/bts_10_top40_contribution.jpg",
-      "bytes": 363073,
-      "sha256": "ea2f54a77a19d7f9a7f3f3d2a7b25e4f9a385fd953d35242ee08b2c4f1508099",
+      "file": "final_frames/bts_10_top40_contribution.webp",
+      "bytes": 271802,
+      "sha256": "ca87019e0d3b7351f183855df0323933902d49c68ac6b00929a75d9183a63d9a",
       "source_bytes": 17844259,
       "source_sha256": "24c2a90c40fdd9968757184a1bde87776f743af00c5bc16e868383abc8224cf2"
     },
     {
       "source": "bts/samsung top40/prepping at night.png",
-      "file": "final_frames/bts_10_top40_night_prep.jpg",
-      "bytes": 384391,
-      "sha256": "e810563e3bf202c180a9486342b3eac56471c14d1151e7e62b552316b3d57860",
+      "file": "final_frames/bts_10_top40_night_prep.webp",
+      "bytes": 305520,
+      "sha256": "c71049fb404f6b9ba0890fb0eb78afc300db17521f4fd725686c00cfed4435dd",
       "source_bytes": 10389135,
       "source_sha256": "8595a065d6cd969b5a12ef7e727be83a6cdab2c0373ef7170ca0a61aca63a769"
     },
@@ -644,41 +774,41 @@
     },
     {
       "source": "bts/samsung top40/rooftop pizza party.png",
-      "file": "final_frames/bts_10_top40_pizza_1.jpg",
-      "bytes": 503164,
-      "sha256": "2cfc5833bb440b66d7acfbcb1a05e4b1c627c121c441fbe6db1eac13027fe0ba",
+      "file": "final_frames/bts_10_top40_pizza_1.webp",
+      "bytes": 455514,
+      "sha256": "4c42b8aca7e78a8a3f35df141c6ec3f9edf2850dead5d462ae116d86ecb86304",
       "source_bytes": 12093514,
       "source_sha256": "bd8bf0809de6bd46749e3c9a3c7a2f0f3ac18a89ea524929c06d93b9c1fccdaf"
     },
     {
       "source": "bts/samsung top40/2nd pizza party at night.png",
-      "file": "final_frames/bts_10_top40_pizza_2.jpg",
-      "bytes": 249233,
-      "sha256": "d5f5027e9c7614b595cf2ea368b059ee7d582b5fb5194cc571c9442a201fcbf2",
+      "file": "final_frames/bts_10_top40_pizza_2.webp",
+      "bytes": 174444,
+      "sha256": "9ea3f4acbdcfbd242b8d02b2edb7c31730a836ec80c7a198dcea993e4cf8dbef",
       "source_bytes": 7617524,
       "source_sha256": "2e94221c078db67116b5a837475485aa317770d85b25a9d9a36d66fa6a1f54ff"
     },
     {
       "source": "bts/samsung top40/3rd pizza party.png",
-      "file": "final_frames/bts_10_top40_pizza_3.jpg",
-      "bytes": 403572,
-      "sha256": "d24597bc01911942f7022f5cf3a3ef748e72210756ea1f1f6716387c759761f8",
+      "file": "final_frames/bts_10_top40_pizza_3.webp",
+      "bytes": 317736,
+      "sha256": "fd7d1d512a98ba1b14a9330344fe79de383c8eba7650ddda2a8fb0679c329fe9",
       "source_bytes": 18455583,
       "source_sha256": "82ea204cb0befbf75b7a0fcd241e484627296a83c1c0c655cdead5a5961cfa7d"
     },
     {
       "source": "bts/samsung top40/4th movie watchparty at night.png",
-      "file": "final_frames/bts_10_top40_watchparty.jpg",
-      "bytes": 426437,
-      "sha256": "452173bab13bf655e3fe005ad9444399b1b625ec6231729b0edbd3ed531da28d",
+      "file": "final_frames/bts_10_top40_watchparty.webp",
+      "bytes": 341194,
+      "sha256": "6c8319c23041f7f2c0b213ddb96d013417b961f7ba8faa9a508ab7b0b5fef3bf",
       "source_bytes": 20019874,
       "source_sha256": "45fbc2e4aaef70029e62e490c208ceafa5fe35da7349ef532749bfd92cb36b14"
     },
     {
       "source": "bts/samsung top40/chilling at the pool.png",
-      "file": "final_frames/bts_10_top40_pool.jpg",
-      "bytes": 440833,
-      "sha256": "831ec30f573a33ad073e631f2d14e37c932d06fcd40f3c7c547101bb7f7d0f80",
+      "file": "final_frames/bts_10_top40_pool.webp",
+      "bytes": 348098,
+      "sha256": "a439966e3695f145c27d9e1810be30fa4067f3ed0be98ec73f42adcddbb12137",
       "source_bytes": 10012016,
       "source_sha256": "2920c911e9629edfb28c7658ec1b0a5ec300fb3442a3db246383bc919f888376"
     },
@@ -692,31 +822,35 @@
     },
     {
       "source": "bts/samsung top40/in apple store with samsung tshirt fuuhh.png",
-      "file": "final_frames/bts_10_top40_apple_store.jpg",
-      "bytes": 287120,
-      "sha256": "9b24e6cc7ed66c4e252bb2790f2a7bae26f9cdbf939e0476d9d386a56ec0da30",
+      "file": "final_frames/bts_10_top40_apple_store.webp",
+      "bytes": 199400,
+      "sha256": "102c75c56f94416f56761ffe8231b1fad1b18d7a7245bea79a04dd8a1461c3fa",
       "source_bytes": 17133087,
       "source_sha256": "f534d9cfa67c356604f50a4ee54154a54355266b4330a4af37ec3e255c8f4196"
     },
     {
       "source": "bts/samsung top40/hahaha, in toy train like kids.png",
-      "file": "final_frames/bts_10_top40_toy_train.jpg",
-      "bytes": 451161,
-      "sha256": "088709608e5f4976a8173bef565deda3dda175bdb7fe6cc8cb3152186a00553d",
+      "file": "final_frames/bts_10_top40_toy_train.webp",
+      "bytes": 323116,
+      "sha256": "fb4d89e9254441fea0af8b3a76b5957aafc0a2c6d754fc417d042aa4ea802276",
       "source_bytes": 17729984,
       "source_sha256": "0e14e02a3554588c8de764685675a9585f4e68a6c2fdb832a984e7896e71bc2b"
     },
     {
       "source": "logos/ashoka.png",
-      "file": "final_frames/logo_ashoka.png",
-      "bytes": 49048,
-      "sha256": "983a28aac2846dcdef88f2fbc3b4fe65ae608fadc7d4588648ea9436a025531c"
+      "file": "final_frames/logo_ashoka.webp",
+      "bytes": 24400,
+      "sha256": "87963a06db694430bdce34acf1d12085b2ee1690a1e3f90cc965ed02bdef84c2",
+      "source_bytes": 49048,
+      "source_sha256": "983a28aac2846dcdef88f2fbc3b4fe65ae608fadc7d4588648ea9436a025531c"
     },
     {
       "source": "logos/bblc.png",
-      "file": "final_frames/logo_bblc.png",
-      "bytes": 15728,
-      "sha256": "db8532e1f31098285c603a62571890d8a01f53a67cbe708e804913c8b096ba69"
+      "file": "final_frames/logo_bblc.webp",
+      "bytes": 7782,
+      "sha256": "0cf387f7e45f6dc31fd3ad03db17d2d2215fc07559be39cc2ed14374a17db17d",
+      "source_bytes": 15728,
+      "source_sha256": "db8532e1f31098285c603a62571890d8a01f53a67cbe708e804913c8b096ba69"
     },
     {
       "source": "logos/cbse.svg",
@@ -726,21 +860,27 @@
     },
     {
       "source": "logos/chitkara.png",
-      "file": "final_frames/logo_chitkara.png",
-      "bytes": 6268,
-      "sha256": "7a2ebda510f128a6232e0dc8d9a2766ce8a9e295b7f7e168a6c1f2b446659d7c"
+      "file": "final_frames/logo_chitkara.webp",
+      "bytes": 1794,
+      "sha256": "416ae84153b2e9c906507b684f8e10d9a71451fc38f440d7d19d34c9e5dad950",
+      "source_bytes": 6268,
+      "source_sha256": "7a2ebda510f128a6232e0dc8d9a2766ce8a9e295b7f7e168a6c1f2b446659d7c"
     },
     {
       "source": "logos/designchampionship.png",
-      "file": "final_frames/logo_designchampionship.png",
-      "bytes": 21163,
-      "sha256": "b7f204e7fb3c28f6e62e56540f2e2510d03f8346c2d03323a3d5ff2926360086"
+      "file": "final_frames/logo_designchampionship.webp",
+      "bytes": 13660,
+      "sha256": "9b5be832123184187ff2bc73b7c64f58b6e2390f405ea128fd6b094cf56f192f",
+      "source_bytes": 21163,
+      "source_sha256": "b7f204e7fb3c28f6e62e56540f2e2510d03f8346c2d03323a3d5ff2926360086"
     },
     {
       "source": "logos/fitt.png",
-      "file": "final_frames/logo_fitt.png",
-      "bytes": 24354,
-      "sha256": "00e559acea3bc739f04e6bd3564d96ba66bb3bfcf1baeadf3d0d6da2cc6a3361"
+      "file": "final_frames/logo_fitt.webp",
+      "bytes": 10110,
+      "sha256": "8e33dfc4b65ff3d3ff596ae01e8730f9f6083df94ebe9e8e00ce39c75b1c545f",
+      "source_bytes": 24354,
+      "source_sha256": "00e559acea3bc739f04e6bd3564d96ba66bb3bfcf1baeadf3d0d6da2cc6a3361"
     },
     {
       "source": "logos/generation-global.svg",
@@ -756,15 +896,19 @@
     },
     {
       "source": "logos/gosharpener.png",
-      "file": "final_frames/logo_gosharpener.png",
-      "bytes": 2131,
-      "sha256": "ddfd98ed52904b0891ad2bac99ff52f35d3b09da15efa627c5b8fe5d81abc6dc"
+      "file": "final_frames/logo_gosharpener.webp",
+      "bytes": 1136,
+      "sha256": "22af769563b6b1c13e3816e92bac3daab66f8e7d981e7541a1575522e557d5a6",
+      "source_bytes": 2131,
+      "source_sha256": "ddfd98ed52904b0891ad2bac99ff52f35d3b09da15efa627c5b8fe5d81abc6dc"
     },
     {
       "source": "logos/gurukul.png",
-      "file": "final_frames/logo_gurukul.png",
-      "bytes": 37159,
-      "sha256": "3d8e27edc45d9ecedb60332c5d7ecede575d8f75f0df0971fcdca66de06e98c7"
+      "file": "final_frames/logo_gurukul.webp",
+      "bytes": 19714,
+      "sha256": "f9ddf0415c2491770b36a80b946975ba5ae79340238fa2d22ebfc2888422ae9c",
+      "source_bytes": 37159,
+      "source_sha256": "3d8e27edc45d9ecedb60332c5d7ecede575d8f75f0df0971fcdca66de06e98c7"
     },
     {
       "source": "logos/iai2o.svg",
@@ -786,21 +930,27 @@
     },
     {
       "source": "logos/jharkhand-forest.png",
-      "file": "final_frames/logo_jharkhand_forest.png",
-      "bytes": 11746,
-      "sha256": "d55b9df39471d100ab213c5801f1f8c86dcfac3100a711ba152b73c73efd3da5"
+      "file": "final_frames/logo_jharkhand_forest.webp",
+      "bytes": 3468,
+      "sha256": "8716ce0b20337f8c3381368b2a577b0bda463f3511df99447be56eee1c3bfb81",
+      "source_bytes": 11746,
+      "source_sha256": "d55b9df39471d100ab213c5801f1f8c86dcfac3100a711ba152b73c73efd3da5"
     },
     {
       "source": "logos/jhu-ghlc.png",
-      "file": "final_frames/logo_jhu_ghlc.png",
-      "bytes": 11276,
-      "sha256": "21147082537ee05349a767613b0af8deff0aeaedbb5fcfa92eaf3153ff5dbbcf"
+      "file": "final_frames/logo_jhu_ghlc.webp",
+      "bytes": 4628,
+      "sha256": "c78c8a2e8c50e87cf8d6ce47255ffefbb8cfd6deaf4166a4238ccf7acfb368fb",
+      "source_bytes": 11276,
+      "source_sha256": "21147082537ee05349a767613b0af8deff0aeaedbb5fcfa92eaf3153ff5dbbcf"
     },
     {
       "source": "logos/kku.png",
-      "file": "final_frames/logo_kku.png",
-      "bytes": 27351,
-      "sha256": "6306598c5186d2db836b157f2f75808ac83202f04b4244292a632d8685907e5f"
+      "file": "final_frames/logo_kku.webp",
+      "bytes": 17866,
+      "sha256": "18348288d1c124189f75f8686702b6f8da5bed8c3d7f442ec23e54047c99820f",
+      "source_bytes": 27351,
+      "source_sha256": "6306598c5186d2db836b157f2f75808ac83202f04b4244292a632d8685907e5f"
     },
     {
       "source": "logos/lodha.svg",
@@ -828,9 +978,11 @@
     },
     {
       "source": "logos/niet.png",
-      "file": "final_frames/logo_niet.png",
-      "bytes": 23805,
-      "sha256": "e31a16f0ff4bfbf7b99e604d7f7bbb432ee710de90aed575810c97f459877503"
+      "file": "final_frames/logo_niet.webp",
+      "bytes": 15336,
+      "sha256": "ee4cdba91ed02cf3d8c1175bdc6fdbd1863e4665ee4caffdf63a3f32d20bb265",
+      "source_bytes": 23805,
+      "source_sha256": "e31a16f0ff4bfbf7b99e604d7f7bbb432ee710de90aed575810c97f459877503"
     },
     {
       "source": "logos/nus.svg",
@@ -840,21 +992,27 @@
     },
     {
       "source": "logos/nyas.png",
-      "file": "final_frames/logo_nyas.png",
-      "bytes": 14766,
-      "sha256": "e24a6e3a76f7d6949c58e3e899852219534861ea9562ba0d372bf8431c093cbf"
+      "file": "final_frames/logo_nyas.webp",
+      "bytes": 9558,
+      "sha256": "5f1059179d13e24dd0794264c431cb86011603d2b7455a2a576625baf1a5d279",
+      "source_bytes": 14766,
+      "source_sha256": "e24a6e3a76f7d6949c58e3e899852219534861ea9562ba0d372bf8431c093cbf"
     },
     {
       "source": "logos/projectgrid.png",
-      "file": "final_frames/logo_projectgrid.png",
-      "bytes": 5906,
-      "sha256": "a8d5fb29150eb32fbf4646dea38971665fe6b8968f641be96549bca921762954"
+      "file": "final_frames/logo_projectgrid.webp",
+      "bytes": 3640,
+      "sha256": "aec921c342321ffad634605743dc44c01eef6057c307a4203259efdc69f24ec8",
+      "source_bytes": 5906,
+      "source_sha256": "a8d5fb29150eb32fbf4646dea38971665fe6b8968f641be96549bca921762954"
     },
     {
       "source": "logos/ryn.png",
-      "file": "final_frames/logo_ryn.png",
-      "bytes": 24346,
-      "sha256": "ed18aeb4295d9b1df6841b79fc666b7463b9f97409b70a8903a33d3c7acbe7a2"
+      "file": "final_frames/logo_ryn.webp",
+      "bytes": 16666,
+      "sha256": "a3b6c705850d47341f6a3cec716c43e402a428f2baee4490d8d37f441a2a595b",
+      "source_bytes": 24346,
+      "source_sha256": "ed18aeb4295d9b1df6841b79fc666b7463b9f97409b70a8903a33d3c7acbe7a2"
     },
     {
       "source": "logos/samsung.svg",
@@ -864,9 +1022,11 @@
     },
     {
       "source": "logos/sjwp.png",
-      "file": "final_frames/logo_sjwp.png",
-      "bytes": 23509,
-      "sha256": "c4c68474c63e0597936c4ff3abbed44bd32f9a4b27d1144f6404b54d122f2555"
+      "file": "final_frames/logo_sjwp.webp",
+      "bytes": 18644,
+      "sha256": "fd2a894b0ef43c54782c0ef3f624ceb2d1d32c4b5426f462bf7bed5d8db6512d",
+      "source_bytes": 23509,
+      "source_sha256": "c4c68474c63e0597936c4ff3abbed44bd32f9a4b27d1144f6404b54d122f2555"
     },
     {
       "source": "logos/springer.svg",
@@ -876,9 +1036,11 @@
     },
     {
       "source": "logos/sssutms.png",
-      "file": "final_frames/logo_sssutms.png",
-      "bytes": 21946,
-      "sha256": "dcabe8f8701a71ce344a85638ab66d678733b5634ad11e4ff05405b02f49be0d"
+      "file": "final_frames/logo_sssutms.webp",
+      "bytes": 11842,
+      "sha256": "aee7dfa0673c2025f87b68dcf8a5ce2e14ca46dc69e16b07e18dbd038cc4389d",
+      "source_bytes": 21946,
+      "source_sha256": "dcabe8f8701a71ce344a85638ab66d678733b5634ad11e4ff05405b02f49be0d"
     },
     {
       "source": "logos/tatapower.svg",
@@ -888,9 +1050,11 @@
     },
     {
       "source": "logos/varshney-samaj.png",
-      "file": "final_frames/logo_varshney_samaj.png",
-      "bytes": 29294,
-      "sha256": "8aff8487021bc1ea350cce6b5882bbee8a648e5b6b7b435a5116ad87a21f5684"
+      "file": "final_frames/logo_varshney_samaj.webp",
+      "bytes": 7172,
+      "sha256": "f0090e561d4bd7909ea5dcccbf04e4233ee7308c91d8b59551648d4c2692364d",
+      "source_bytes": 29294,
+      "source_sha256": "8aff8487021bc1ea350cce6b5882bbee8a648e5b6b7b435a5116ad87a21f5684"
     },
     {
       "source": "logos/wiley.svg",
@@ -900,15 +1064,73 @@
     },
     {
       "source": "logos/yau.png",
-      "file": "final_frames/logo_yau.png",
-      "bytes": 87948,
-      "sha256": "6644b18091c86d72a6bdfd82d3f13b89a272128cbbfd5b35fc56ddbf03b5235b"
+      "file": "final_frames/logo_yau.webp",
+      "bytes": 16898,
+      "sha256": "3c3b716f507360e4034c756d2a1abafb299648bae2a7e27bed8920e06aaedbff",
+      "source_bytes": 87948,
+      "source_sha256": "6644b18091c86d72a6bdfd82d3f13b89a272128cbbfd5b35fc56ddbf03b5235b"
     },
     {
       "source": "rec/chetna.webp",
       "file": "final_frames/portrait_chetna.webp",
       "bytes": 4510,
       "sha256": "43f9327656bb6f099a61738e73a6791be5d8c4f0b48eec6d4884b5201729d73e"
+    },
+    {
+      "source": "new/bblc/beam or smthing at iuac.mp4",
+      "file": "final_frames/bblc_iuac.mp4",
+      "bytes": 1844772,
+      "sha256": "7a0bb6be887b86e3ef91e86e55e1f14cfdbf99be401903ed54fd1f384a110db4"
+    },
+    {
+      "source": "new/bblc/bts)revising at last bench.jpg",
+      "file": "final_frames/bblc_revision.webp",
+      "bytes": 810096,
+      "sha256": "74f5439b76ce2f10ac8eb9d14aad4c4739cba941d587077177a411e0f3c3ff22"
+    },
+    {
+      "source": "new/bblc/bts_learning how to tie a tie just before the event starts in the cab.jpg",
+      "file": "final_frames/bblc_tie.webp",
+      "bytes": 699254,
+      "sha256": "c1ed08cb8c13692c230af5ab37ae39f12bd3d3368aa909f33f5563508b113cba"
+    },
+    {
+      "source": "new/bblc/bts_making cue cards.jpg",
+      "file": "final_frames/bblc_cards.webp",
+      "bytes": 762390,
+      "sha256": "d95f84081724b249277c9481cb3cfb83cc08617069d8c1557f2a3cdced81bf67"
+    },
+    {
+      "source": "new/bblc/facility visit at iuac.jpg",
+      "file": "final_frames/bblc_facility.webp",
+      "bytes": 901614,
+      "sha256": "861710ef59fdebe3fa53149aa1085285c4852fe9bed317ccbdd1ab88fff7ede8"
+    },
+    {
+      "source": "new/bblc/WhatsApp Image 2026-12-23 at 16.33.47.jpeg",
+      "file": "final_frames/bblc_event.webp",
+      "bytes": 143950,
+      "sha256": "69b7894ba9cda7881987286e0040baaf3ef1540aca5f111904de461b27a23d47"
+    },
+    {
+      "source": "new/bblc/with Mr rajeev mehta, scientist h at iuac.jpg",
+      "file": "final_frames/bblc_mehta.webp",
+      "bytes": 884698,
+      "sha256": "9fc4b64b8f724291154808b9d258393d733e1e619695df4efd07dd277895915d"
+    },
+    {
+      "source": "new/bblc/zoomedTeam picture with Dr. Archana Sharma.jpg",
+      "file": "final_frames/bblc_team.webp",
+      "bytes": 475112,
+      "sha256": "eef0686111f76cab5ddd3a13b736dc14a341bd7736f099692008592d91b6a1f0"
+    },
+    {
+      "source": "new/bblc/oral defense video.mp4",
+      "file": "final_frames/bblc_oral_defense.mp4",
+      "bytes": 15708540,
+      "sha256": "dd102bdff3b494211357be88650391ed72592f1d307dbf8a1a53e849a33b9c8b",
+      "source_bytes": 32884708,
+      "source_sha256": "a6e9b25be6aeb66209afc45038e167e42ec2781c9257424193f92db0c036e6a0"
     }
   ]
 }
