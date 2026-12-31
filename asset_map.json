@@ -1,12 +1,12 @@
 {
-  "asset_count": 148,
+  "asset_count": 180,
   "counts": {
-    "images": 120,
-    "videos": 22,
-    "other": 1,
-    "pdfs": 5
+    "images": 151,
+    "videos": 23,
+    "pdfs": 5,
+    "other": 1
   },
-  "total_bytes": 238550409,
+  "total_bytes": 257814460,
   "assets": [
     {
       "source": "frames/01_lodha/felicitation by vice chancellor, Somak Raychaudhury.jpg",
@@ -1131,6 +1131,262 @@
       "sha256": "dd102bdff3b494211357be88650391ed72592f1d307dbf8a1a53e849a33b9c8b",
       "source_bytes": 32884708,
       "source_sha256": "a6e9b25be6aeb66209afc45038e167e42ec2781c9257424193f92db0c036e6a0"
+    },
+    {
+      "source": "award-records/arya-merit.png",
+      "file": "final_frames/award_arya_merit.png",
+      "bytes": 2422306,
+      "sha256": "c5d0a7316cbe85a20c54b469f77f3a60c97ea63b8137f6875f08eea552e683e9",
+      "source_bytes": 2422306,
+      "source_sha256": "c5d0a7316cbe85a20c54b469f77f3a60c97ea63b8137f6875f08eea552e683e9"
+    },
+    {
+      "source": "award-records/ashoka-email.png",
+      "file": "final_frames/award_ashoka_email.png",
+      "bytes": 99987,
+      "sha256": "276d6e9f3c2851758d86cef594344a2c75728781a8fb5e9ed0b0dcb932cf4367",
+      "source_bytes": 99987,
+      "source_sha256": "276d6e9f3c2851758d86cef594344a2c75728781a8fb5e9ed0b0dcb932cf4367"
+    },
+    {
+      "source": "award-records/bblc-runner-up.png",
+      "file": "final_frames/award_bblc_runner_up.png",
+      "bytes": 4717567,
+      "sha256": "bea41e374783d9cf080318d5f551c5b357bfe9f09460638da5760e959a448885",
+      "source_bytes": 4717567,
+      "source_sha256": "bea41e374783d9cf080318d5f551c5b357bfe9f09460638da5760e959a448885"
+    },
+    {
+      "source": "award-records/bebras.jpg",
+      "file": "final_frames/award_bebras.jpg",
+      "bytes": 207345,
+      "sha256": "7aa4f37023d17b20d62fca08f1fbfb32b641f533fccd91d6bec9154272adb1e2",
+      "source_bytes": 207345,
+      "source_sha256": "7aa4f37023d17b20d62fca08f1fbfb32b641f533fccd91d6bec9154272adb1e2"
+    },
+    {
+      "source": "award-records/bose-certificate.jpg",
+      "file": "final_frames/award_bose_certificate.jpg",
+      "bytes": 663499,
+      "sha256": "094c31c2581920f890a5b44da895a77107e7921cf65337100bed274c6eb07eea",
+      "source_bytes": 663499,
+      "source_sha256": "094c31c2581920f890a5b44da895a77107e7921cf65337100bed274c6eb07eea"
+    },
+    {
+      "source": "award-records/cathedral.jpg",
+      "file": "final_frames/award_cathedral.jpg",
+      "bytes": 172301,
+      "sha256": "524bf030a02f7a44e9d3fe7b3440d4900e5f56044a49f175c76b796c2ba63ad4",
+      "source_bytes": 172301,
+      "source_sha256": "524bf030a02f7a44e9d3fe7b3440d4900e5f56044a49f175c76b796c2ba63ad4"
+    },
+    {
+      "source": "award-records/financial-literacy.png",
+      "file": "final_frames/award_financial_literacy.png",
+      "bytes": 98958,
+      "sha256": "1e0c90b4e1abd7d3642be1375dbb72f69a43ecfc3b23972490010108972af788",
+      "source_bytes": 98958,
+      "source_sha256": "1e0c90b4e1abd7d3642be1375dbb72f69a43ecfc3b23972490010108972af788"
+    },
+    {
+      "source": "award-records/futuretech.jpg",
+      "file": "final_frames/award_futuretech.jpg",
+      "bytes": 266383,
+      "sha256": "cf6122d6eaa53e5fcf2238a0fd4cb2faa35e90fd8bbd9cac9d105573f286e896",
+      "source_bytes": 266383,
+      "source_sha256": "cf6122d6eaa53e5fcf2238a0fd4cb2faa35e90fd8bbd9cac9d105573f286e896"
+    },
+    {
+      "source": "award-records/hcl-jigsaw.jpg",
+      "file": "final_frames/award_hcl_jigsaw.jpg",
+      "bytes": 145617,
+      "sha256": "855ab1850792b6a43a80d795832cccdad74626e08d60ae649230437b0191264d",
+      "source_bytes": 145617,
+      "source_sha256": "855ab1850792b6a43a80d795832cccdad74626e08d60ae649230437b0191264d"
+    },
+    {
+      "source": "award-records/iai2o-invitation.png",
+      "file": "final_frames/award_iai2o_invitation.png",
+      "bytes": 331773,
+      "sha256": "b83ba932c856ce83f00187359aad30f119387d63bdbfa1909a41bb63b7f42c66",
+      "source_bytes": 331773,
+      "source_sha256": "b83ba932c856ce83f00187359aad30f119387d63bdbfa1909a41bb63b7f42c66"
+    },
+    {
+      "source": "award-records/iaio-list.jpg",
+      "file": "final_frames/award_iaio_list.jpg",
+      "bytes": 248177,
+      "sha256": "f8b70298321c1f9c29ba0479355e6ffcef51084034da4bfa8bf4786f86d4a175",
+      "source_bytes": 248177,
+      "source_sha256": "f8b70298321c1f9c29ba0479355e6ffcef51084034da4bfa8bf4786f86d4a175"
+    },
+    {
+      "source": "award-records/mercatus-email.png",
+      "file": "final_frames/award_mercatus_email.png",
+      "bytes": 36615,
+      "sha256": "4d6a12491339089271a9fdbb2de828900433fe81bccc39fe6c30ba4427a322cd",
+      "source_bytes": 36615,
+      "source_sha256": "4d6a12491339089271a9fdbb2de828900433fe81bccc39fe6c30ba4427a322cd"
+    },
+    {
+      "source": "award-records/purple-comet-team.jpg",
+      "file": "final_frames/award_purple_comet_team.jpg",
+      "bytes": 121740,
+      "sha256": "08e99e054fc48c0f1035543e0a000cde6ed98ed7649ae0b5356c0fa176fae846",
+      "source_bytes": 121740,
+      "source_sha256": "08e99e054fc48c0f1035543e0a000cde6ed98ed7649ae0b5356c0fa176fae846"
+    },
+    {
+      "source": "award-records/purple-comet.png",
+      "file": "final_frames/award_purple_comet.png",
+      "bytes": 295101,
+      "sha256": "2cecff1f429773c1847ea37573ff1123c1fdbb8b8cfa41d45ebc51012ef1aa33",
+      "source_bytes": 295101,
+      "source_sha256": "2cecff1f429773c1847ea37573ff1123c1fdbb8b8cfa41d45ebc51012ef1aa33"
+    },
+    {
+      "source": "award-records/samsung-trophy.jpg",
+      "file": "final_frames/award_samsung_trophy.jpg",
+      "bytes": 60145,
+      "sha256": "388c8600426b032d211416c64a899a67c21d476cde42171835a5ea0bc5a63d8a",
+      "source_bytes": 60145,
+      "source_sha256": "388c8600426b032d211416c64a899a67c21d476cde42171835a5ea0bc5a63d8a"
+    },
+    {
+      "source": "award-records/samsung-winner.jpg",
+      "file": "final_frames/award_samsung_winner.jpg",
+      "bytes": 1842593,
+      "sha256": "11917e186822179a322d0cf7cc2bf99ad8c431b4abeabab3cd8666cad8dc48ca",
+      "source_bytes": 1842593,
+      "source_sha256": "11917e186822179a322d0cf7cc2bf99ad8c431b4abeabab3cd8666cad8dc48ca"
+    },
+    {
+      "source": "award-records/sbsec-rankings.png",
+      "file": "final_frames/award_sbsec_rankings.png",
+      "bytes": 740123,
+      "sha256": "e2c4ef5059fbb2e7abd295f0132a057a9537b3bbab2ff3cb63a0f95f04ef44b5",
+      "source_bytes": 740123,
+      "source_sha256": "e2c4ef5059fbb2e7abd295f0132a057a9537b3bbab2ff3cb63a0f95f04ef44b5"
+    },
+    {
+      "source": "award-records/sjwp-invitation.png",
+      "file": "final_frames/award_sjwp_invitation.png",
+      "bytes": 326612,
+      "sha256": "129c17f440fc833e72ec45649be62c96c6e066552f072855727089cd34ebf41e",
+      "source_bytes": 326612,
+      "source_sha256": "129c17f440fc833e72ec45649be62c96c6e066552f072855727089cd34ebf41e"
+    },
+    {
+      "source": "award-records/startup.jpg",
+      "file": "final_frames/award_startup.jpg",
+      "bytes": 293330,
+      "sha256": "c3c5a4ef5f269cb80a8cd14e8241ce86d1663819403071fa24c9f17168190f3e",
+      "source_bytes": 293330,
+      "source_sha256": "c3c5a4ef5f269cb80a8cd14e8241ce86d1663819403071fa24c9f17168190f3e"
+    },
+    {
+      "source": "award-records/vvm-district.jpg",
+      "file": "final_frames/award_vvm_district.jpg",
+      "bytes": 263455,
+      "sha256": "7aea6d08c5d98e9727655831eb7f425e469d36121ab9829b03a32f6ebf855c85",
+      "source_bytes": 263455,
+      "source_sha256": "7aea6d08c5d98e9727655831eb7f425e469d36121ab9829b03a32f6ebf855c85"
+    },
+    {
+      "source": "award-records/vvm-school.jpg",
+      "file": "final_frames/award_vvm_school.jpg",
+      "bytes": 254560,
+      "sha256": "d44e1639544e3f8cea228b9b56c52713ea784af031b37beee33dc61a66bdfb60",
+      "source_bytes": 254560,
+      "source_sha256": "d44e1639544e3f8cea228b9b56c52713ea784af031b37beee33dc61a66bdfb60"
+    },
+    {
+      "source": "award-records/vvm-selection.png",
+      "file": "final_frames/award_vvm_selection.png",
+      "bytes": 888573,
+      "sha256": "597fe9847afa7dbdc275ed5ab1fbf492f0b027f473598ba24e6b69a1106d3764",
+      "source_bytes": 888573,
+      "source_sha256": "597fe9847afa7dbdc275ed5ab1fbf492f0b027f473598ba24e6b69a1106d3764"
+    },
+    {
+      "source": "award-records/yau-finalists.png",
+      "file": "final_frames/award_yau_finalists.png",
+      "bytes": 705177,
+      "sha256": "c54cd290cb5bf793c09707634e30b7132bbbd92ede92883bd465be99c2de4f60",
+      "source_bytes": 705177,
+      "source_sha256": "c54cd290cb5bf793c09707634e30b7132bbbd92ede92883bd465be99c2de4f60"
+    },
+    {
+      "source": "award-records/yau-invitation.png",
+      "file": "final_frames/award_yau_invitation.png",
+      "bytes": 388125,
+      "sha256": "0f95a4ba70734d901b5ffc19b438dff4516c67472158b46668ab9b7798ca0dc0",
+      "source_bytes": 388125,
+      "source_sha256": "0f95a4ba70734d901b5ffc19b438dff4516c67472158b46668ab9b7798ca0dc0"
+    },
+    {
+      "source": "project-grid/aaroh-iiit-delhi.webp",
+      "file": "final_frames/projectgrid_aaroh_iiit_delhi.webp",
+      "bytes": 305260,
+      "sha256": "d42c247d8a6dbc526a6efc1582623b3879f3c149ede6d6fc03d302dbdb411a90",
+      "source_bytes": 305260,
+      "source_sha256": "d42c247d8a6dbc526a6efc1582623b3879f3c149ede6d6fc03d302dbdb411a90"
+    },
+    {
+      "source": "project-grid/aurora-winners.avif",
+      "file": "final_frames/projectgrid_aurora_winners.avif",
+      "bytes": 40709,
+      "sha256": "66861e9d407eba70ed4fe55ed1a5087fb6703b4da6adc1cd8fcecb74f7ed03f2",
+      "source_bytes": 40709,
+      "source_sha256": "66861e9d407eba70ed4fe55ed1a5087fb6703b4da6adc1cd8fcecb74f7ed03f2"
+    },
+    {
+      "source": "project-grid/metamorphosis-cohort.webp",
+      "file": "final_frames/projectgrid_metamorphosis_cohort.webp",
+      "bytes": 75974,
+      "sha256": "ccc666e1b66b1f83c9d769955b3c96c026c433f7c124907a8b46d3cb43eaca34",
+      "source_bytes": 75974,
+      "source_sha256": "ccc666e1b66b1f83c9d769955b3c96c026c433f7c124907a8b46d3cb43eaca34"
+    },
+    {
+      "source": "project-grid/prototype-demo.mp4",
+      "file": "final_frames/projectgrid_prototype_demo.mp4",
+      "bytes": 1336951,
+      "sha256": "8b1aae642d1f21f9a21e096b6f9a3bf4bfec05354141f38e5ae4ce9e2488071d",
+      "source_bytes": 1336951,
+      "source_sha256": "8b1aae642d1f21f9a21e096b6f9a3bf4bfec05354141f38e5ae4ce9e2488071d"
+    },
+    {
+      "source": "project-grid/prototype-demo.webp",
+      "file": "final_frames/projectgrid_prototype_demo.webp",
+      "bytes": 64848,
+      "sha256": "a50fe7c2681ea0ac6f0c0f398ffbc6067ba71de1789dcaea7ee1310cfef7314a",
+      "source_bytes": 64848,
+      "source_sha256": "a50fe7c2681ea0ac6f0c0f398ffbc6067ba71de1789dcaea7ee1310cfef7314a"
+    },
+    {
+      "source": "george-mason.png",
+      "file": "final_frames/logo_george_mason.png",
+      "bytes": 38281,
+      "sha256": "58421b53ce540bb7a3a8c178a8017c64af8a9a4a87f59479efffd3ab76f32ead",
+      "source_bytes": 38281,
+      "source_sha256": "58421b53ce540bb7a3a8c178a8017c64af8a9a4a87f59479efffd3ab76f32ead"
+    },
+    {
+      "source": "Yash Varshney_Oral Presentation_IOCTe2026.png",
+      "file": "final_frames/iocte2026_oral_presentation.png",
+      "bytes": 954427,
+      "sha256": "ab6791c69c83b85e237d7b660e1fa0b146bba5e6cf6b9b6691eca2f211fbd30d",
+      "source_bytes": 954427,
+      "source_sha256": "ab6791c69c83b85e237d7b660e1fa0b146bba5e6cf6b9b6691eca2f211fbd30d"
+    },
+    {
+      "source": "Yash Varshney_Event Attendance_IOCTe2026.png",
+      "file": "final_frames/iocte2026_participation.png",
+      "bytes": 857539,
+      "sha256": "38bcc6f0d58126a3e55a55d9b3397a20394a738a6e081e19bc87b5deb885e7a5",
+      "source_bytes": 857539,
+      "source_sha256": "38bcc6f0d58126a3e55a55d9b3397a20394a738a6e081e19bc87b5deb885e7a5"
     }
   ]
 }

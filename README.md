@@ -2,7 +2,7 @@
 
 The portfolio loads these files from the portfolio-site-elements repository via jsDelivr. Publish the media before deploying index.html. Original JPEG and PNG files are retained for older links and excluded from the active inventory. The archived gallery_intro_old.mp4 is also excluded.
 
-The active inventory includes 120 images, 22 videos, 5 PDFs and one directory map. Only bts_10_top40_3am_rehearsal.mp4 has audio. The asset_map.json file records sizes and SHA-256 checksums.
+The active inventory includes 151 images, 23 videos, 5 PDFs and one directory map. Only bts_10_top40_3am_rehearsal.mp4 has audio. The asset_map.json file records sizes and SHA-256 checksums.
 
 | Final file | Original source |
 | --- | --- |
@@ -154,3 +154,35 @@ The active inventory includes 120 images, 22 videos, 5 PDFs and one directory ma
 | [bblc_mehta.webp](bblc_mehta.webp) | `new/bblc/with Mr rajeev mehta, scientist h at iuac.jpg` |
 | [bblc_team.webp](bblc_team.webp) | `new/bblc/zoomedTeam picture with Dr. Archana Sharma.jpg` |
 | [bblc_oral_defense.mp4](bblc_oral_defense.mp4) | `new/bblc/oral defense video.mp4` |
+| [award_arya_merit.png](award_arya_merit.png) | `award-records/arya-merit.png` |
+| [award_ashoka_email.png](award_ashoka_email.png) | `award-records/ashoka-email.png` |
+| [award_bblc_runner_up.png](award_bblc_runner_up.png) | `award-records/bblc-runner-up.png` |
+| [award_bebras.jpg](award_bebras.jpg) | `award-records/bebras.jpg` |
+| [award_bose_certificate.jpg](award_bose_certificate.jpg) | `award-records/bose-certificate.jpg` |
+| [award_cathedral.jpg](award_cathedral.jpg) | `award-records/cathedral.jpg` |
+| [award_financial_literacy.png](award_financial_literacy.png) | `award-records/financial-literacy.png` |
+| [award_futuretech.jpg](award_futuretech.jpg) | `award-records/futuretech.jpg` |
+| [award_hcl_jigsaw.jpg](award_hcl_jigsaw.jpg) | `award-records/hcl-jigsaw.jpg` |
+| [award_iai2o_invitation.png](award_iai2o_invitation.png) | `award-records/iai2o-invitation.png` |
+| [award_iaio_list.jpg](award_iaio_list.jpg) | `award-records/iaio-list.jpg` |
+| [award_mercatus_email.png](award_mercatus_email.png) | `award-records/mercatus-email.png` |
+| [award_purple_comet_team.jpg](award_purple_comet_team.jpg) | `award-records/purple-comet-team.jpg` |
+| [award_purple_comet.png](award_purple_comet.png) | `award-records/purple-comet.png` |
+| [award_samsung_trophy.jpg](award_samsung_trophy.jpg) | `award-records/samsung-trophy.jpg` |
+| [award_samsung_winner.jpg](award_samsung_winner.jpg) | `award-records/samsung-winner.jpg` |
+| [award_sbsec_rankings.png](award_sbsec_rankings.png) | `award-records/sbsec-rankings.png` |
+| [award_sjwp_invitation.png](award_sjwp_invitation.png) | `award-records/sjwp-invitation.png` |
+| [award_startup.jpg](award_startup.jpg) | `award-records/startup.jpg` |
+| [award_vvm_district.jpg](award_vvm_district.jpg) | `award-records/vvm-district.jpg` |
+| [award_vvm_school.jpg](award_vvm_school.jpg) | `award-records/vvm-school.jpg` |
+| [award_vvm_selection.png](award_vvm_selection.png) | `award-records/vvm-selection.png` |
+| [award_yau_finalists.png](award_yau_finalists.png) | `award-records/yau-finalists.png` |
+| [award_yau_invitation.png](award_yau_invitation.png) | `award-records/yau-invitation.png` |
+| [projectgrid_aaroh_iiit_delhi.webp](projectgrid_aaroh_iiit_delhi.webp) | `project-grid/aaroh-iiit-delhi.webp` |
+| [projectgrid_aurora_winners.avif](projectgrid_aurora_winners.avif) | `project-grid/aurora-winners.avif` |
+| [projectgrid_metamorphosis_cohort.webp](projectgrid_metamorphosis_cohort.webp) | `project-grid/metamorphosis-cohort.webp` |
+| [projectgrid_prototype_demo.mp4](projectgrid_prototype_demo.mp4) | `project-grid/prototype-demo.mp4` |
+| [projectgrid_prototype_demo.webp](projectgrid_prototype_demo.webp) | `project-grid/prototype-demo.webp` |
+| [logo_george_mason.png](logo_george_mason.png) | `george-mason.png` |
+| [iocte2026_oral_presentation.png](iocte2026_oral_presentation.png) | `Yash Varshney_Oral Presentation_IOCTe2026.png` |
+| [iocte2026_participation.png](iocte2026_participation.png) | `Yash Varshney_Event Attendance_IOCTe2026.png` |
