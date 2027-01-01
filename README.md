@@ -2,7 +2,7 @@
 
 The portfolio loads these files from the portfolio-site-elements repository via jsDelivr. Publish the media before deploying index.html. Original JPEG and PNG files are retained for older links and excluded from the active inventory. The archived gallery_intro_old.mp4 is also excluded.
 
-The active inventory includes 151 images, 23 videos, 5 PDFs and one directory map. Only bts_10_top40_3am_rehearsal.mp4 has audio. The asset_map.json file records sizes and SHA-256 checksums.
+The inventory includes 153 images, 24 videos, 5 PDFs and one directory map. The SBSEC clip starts muted and has playback controls. The asset_map.json file records sizes and SHA-256 checksums.
 
 | Final file | Original source |
 | --- | --- |
@@ -186,3 +186,6 @@ The active inventory includes 151 images, 23 videos, 5 PDFs and one directory ma
 | [logo_george_mason.png](logo_george_mason.png) | `george-mason.png` |
 | [iocte2026_oral_presentation.png](iocte2026_oral_presentation.png) | `Yash Varshney_Oral Presentation_IOCTe2026.png` |
 | [iocte2026_participation.png](iocte2026_participation.png) | `Yash Varshney_Event Attendance_IOCTe2026.png` |
+| [project_fractal.jpg](project_fractal.jpg) | `projects/fractal.jpg` |
+| [project_innobotix.png](project_innobotix.png) | `projects/innobotix.png` |
+| [sbsec_pitch.mp4](sbsec_pitch.mp4) | `sbsec/original.mkv` |

@@ -1,12 +1,12 @@
 {
-  "asset_count": 180,
+  "asset_count": 183,
   "counts": {
-    "images": 151,
-    "videos": 23,
+    "images": 153,
+    "videos": 24,
     "pdfs": 5,
     "other": 1
   },
-  "total_bytes": 257814460,
+  "total_bytes": 272253269,
   "assets": [
     {
       "source": "frames/01_lodha/felicitation by vice chancellor, Somak Raychaudhury.jpg",
@@ -1387,6 +1387,30 @@
       "sha256": "38bcc6f0d58126a3e55a55d9b3397a20394a738a6e081e19bc87b5deb885e7a5",
       "source_bytes": 857539,
       "source_sha256": "38bcc6f0d58126a3e55a55d9b3397a20394a738a6e081e19bc87b5deb885e7a5"
+    },
+    {
+      "source": "projects/fractal.jpg",
+      "file": "final_frames/project_fractal.jpg",
+      "bytes": 332653,
+      "sha256": "1d48ab5e21311796b8f73b48f26330600d00b90db777dec6e55e90f2a3a80a91",
+      "source_bytes": 332653,
+      "source_sha256": "1d48ab5e21311796b8f73b48f26330600d00b90db777dec6e55e90f2a3a80a91"
+    },
+    {
+      "source": "projects/innobotix.png",
+      "file": "final_frames/project_innobotix.png",
+      "bytes": 1165626,
+      "sha256": "479bc7d0a4820f0ecbf97f0be632d47b6b0c34defda3e67310375a4993563612",
+      "source_bytes": 1165626,
+      "source_sha256": "479bc7d0a4820f0ecbf97f0be632d47b6b0c34defda3e67310375a4993563612"
+    },
+    {
+      "source": "sbsec/original.mkv",
+      "file": "final_frames/sbsec_pitch.mp4",
+      "bytes": 12940530,
+      "sha256": "c647f9f3ba228baa62e750d6bb5564ebfa8c6777cb250a58858f78bf41d51140",
+      "source_bytes": 46418016,
+      "source_sha256": "4957e3b61367599d1d8eb7ff5579de029ca3a45ff436c71f140c469303d19f20"
     }
   ]
 }
